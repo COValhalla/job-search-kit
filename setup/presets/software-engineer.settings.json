@@ -1,0 +1,110 @@
+{
+  "name": "",
+  "_note": "Search settings for one person, from the software engineer preset. Setup fills every blank or null field with the person's own answers and writes this file to people/<name>/settings.json. setup/check_person.py lists any field still blank. The finder reads the folder this file sits in.",
+  "scorer": {
+    "target": "Target: Product Engineer, Software Engineer, Systems Engineer, Backend Engineer, Python Engineer or Developer, or Integration Engineer roles at mid-level or Senior. For \"Systems Engineer\", fit means business systems and integrations, or hardware and software product systems. Score IT or cloud infrastructure roles low. Also fit: hands-on technical leadership roles (Director of Technology, Head of Engineering, CTO, Tech Lead, Lead Engineer, Founding Engineer) where the person still builds a good part of the week and leads a small team of about 1 to 5. Score people-management roles without hands-on building low."
+  },
+  "sources": {
+    "boards": true,
+    "remotive": true,
+    "remoteok": true,
+    "hn": true,
+    "adzuna": false,
+    "tech_jobs_for_good": false,
+    "linkedin_alerts": false
+  },
+  "adzuna": {
+    "_note": "US search of Adzuna, one call per query, led by Python. The app ID and key are read from the macOS keychain, saved through a Mac password box by finder/setup_adzuna.py. Each query is one call against Adzuna's allowance.",
+    "country": "us",
+    "results_per_page": 50,
+    "queries": [
+      "python engineer",
+      "python developer",
+      "software engineer python",
+      "product engineer python",
+      "backend engineer python",
+      "systems engineer python",
+      "integration engineer python"
+    ]
+  },
+  "hn_max_comments": 800,
+  "scorer_batch_size": 100,
+  "scorer_text_chars": 1500,
+  "stack": {
+    "_note": "Free scan of each posting's full text. A posting whose Node.js or TypeScript mentions outnumber its preferred-stack mentions is marked Node.js/TypeScript as the main language, and the scorer lowers its score by against_penalty.",
+    "prefer": [
+      "python",
+      "fastapi",
+      "flask",
+      "django",
+      "gcp",
+      "google cloud",
+      "cloud run"
+    ],
+    "against": [
+      "node[ .]?js",
+      "typescript"
+    ],
+    "against_penalty": 1
+  },
+  "size": {
+    "_note": "Company size, in employees. Up to small_max is small and adds small_bonus to the rank. More than very_large_min is very large and takes very_large_penalty off. Between them is mid: no change. The scorer estimates the count from the posting and the company's name; a company in known (matched by name, ignoring case) uses that count instead. The digest shows a Size line for each job. Folders without this block are unchanged.",
+    "small_max": 200,
+    "very_large_min": 1000,
+    "small_bonus": 1,
+    "very_large_penalty": 0.5,
+    "known": {}
+  },
+  "digest_top_n": 10,
+  "digest_min_score": 3,
+  "max_drafts_per_run": 3,
+  "rules": {
+    "title_patterns": [
+      "product engineers?",
+      "software engineers?",
+      "systems engineers?",
+      "backend engineers?",
+      "python (?:engineers?|developers?)",
+      "integration engineers?",
+      "directors? of (?:technology|engineering)",
+      "head of engineering",
+      "cto",
+      "tech leads?",
+      "lead engineers?",
+      "founding engineers?"
+    ],
+    "level_label": "mid-level, Senior, or hands-on technical leadership",
+    "level_exclude": [
+      "staff",
+      "principal",
+      "manager",
+      "managers",
+      "vp",
+      "vice president",
+      "intern",
+      "internship",
+      "new grad",
+      "junior",
+      "associate",
+      "entry[- ]level"
+    ],
+    "pay_floor": null,
+    "home_state": {
+      "name": "",
+      "abbr": ""
+    },
+    "commute_in_area": [],
+    "commute_out_of_area": [],
+    "commute_address_check": [],
+    "commute_boundary": {
+      "inside": "",
+      "outside": ""
+    }
+  },
+  "mail": {
+    "digest_to": "",
+    "alert_tag": "",
+    "_note": "Email digest only. The digest goes to this address and replies come from it. Setup asks the person to type it, then confirm it. Leave both blank when digest_by is app."
+  },
+  "digest_by": ""
+}

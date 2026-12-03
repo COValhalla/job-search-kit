@@ -1,0 +1,601 @@
+{
+ "thread_id": 49922569,
+ "title": "Ask HN: Who is hiring? (October 2026)",
+ "comments": [
+  {
+   "by": "futohq",
+   "id": 49926618,
+   "kids": [
+    49928737,
+    49936321,
+    49989851,
+    49933321,
+    49928719,
+    49937225
+   ],
+   "parent": 49922569,
+   "text": "FUTO | <a href=\"https:&#x2F;&#x2F;futo.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;futo.tech&#x2F;</a> | Austin, TX | REMOTE(Worldwide) or ONSITE | Full Time<p>FUTO is an organization dedicated to developing, both through internal engineering and investment, technologies that frustrate centralization and industry consolidation. Our work consists of a combination of in-house engineering projects, targeted investments, generous grants, and multi-media public education efforts.<p>Immich is on a mission to provide a secure and private home for your most precious memories through our high-performance, self-hostable photo and video backup solution.<p>Roles currently available:<p>Mobile Developer - Immich: <a href=\"https:&#x2F;&#x2F;futo.tech&#x2F;jobs&#x2F;mobile-developer-immich\" rel=\"nofollow\">https:&#x2F;&#x2F;futo.tech&#x2F;jobs&#x2F;mobile-developer-immich</a><p>More listings here: <a href=\"https:&#x2F;&#x2F;careers.futo.tech&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;careers.futo.tech&#x2F;</a><p>We have now hired seven employees from these HN postings. We highly encourage people to mention that you came from here in your application.",
+   "time": 1790886149,
+   "type": "comment"
+  },
+  {
+   "by": "mwest1066",
+   "id": 49922584,
+   "kids": [
+    49928484,
+    49966115,
+    49942926
+   ],
+   "parent": 49922569,
+   "text": "PrairieLearn (Remote US) — Full-Stack Software Engineer — TypeScript &#x2F; Postgres &#x2F; React &#x2F; AI<p>PrairieLearn (<a href=\"https:&#x2F;&#x2F;www.prairielearn.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.prairielearn.com</a>) is an open-source assessment platform used by universities across the US (Berkeley, Princeton, Michigan, Illinois, and others). We power mastery-based learning and large-scale exams.<p>We’re a small, profitable, early-stage company (bootstrapped, no VC) that is growing quickly. Our users love us and we have very high retention and rapid spread through word of mouth. As an early-stage hire, you’ll work across the stack and enjoy meaningful ownership from day one.<p>Tech we use: Node.js &#x2F; TypeScript backend, Postgres, AWS, React. We’re also developing AI tooling, including LLM agents to help instructors create content, and vision-language models to help grade student work. PrairieLearn is open core: <a href=\"https:&#x2F;&#x2F;github.com&#x2F;PrairieLearn&#x2F;PrairieLearn\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;PrairieLearn&#x2F;PrairieLearn</a><p>Details:<p>- Location: Remote (US only)<p>- Salary: $100k-$180k depending on experience<p>- Benefits: Stock options (0.5% - 1.5%), unlimited PTO, flexible hours<p>- Role: Full-time. (We’re not able to sponsor visas at this time.)<p>Apply at <a href=\"https:&#x2F;&#x2F;www.prairielearn.com&#x2F;jobs-ashby?utm_source=YeEJ5MAKkr&amp;ashby_jid=ee6fdbc3-1c3a-4fa3-bb3f-13ddab449baf\" rel=\"nofollow\">https:&#x2F;&#x2F;www.prairielearn.com&#x2F;jobs-ashby?utm_source=YeEJ5MAKk...</a>",
+   "time": 1790866957,
+   "type": "comment"
+  },
+  {
+   "by": "yboris",
+   "id": 49925643,
+   "kids": [
+    49928458,
+    49933782,
+    49933885,
+    49934820,
+    49930945
+   ],
+   "parent": 49922569,
+   "text": "It&#x27;s my duty again to point out the popular request of including a <i>4DWW</i> tag in the description to communicate community interest in the <i>Four Day Work Week</i><p>Four characters more in the description is all we ask <i>&lt;bowing&gt;</i>",
+   "time": 1790880940,
+   "type": "comment"
+  },
+  {
+   "by": "rebeccaffrank",
+   "id": 49929056,
+   "kids": [
+    49953384
+   ],
+   "parent": 49922569,
+   "text": "GiveDirectly | Senior Software Engineer | REMOTE in select countries (listed here <a href=\"https:&#x2F;&#x2F;perfectwiki.page&#x2F;p&#x2F;iOeyfUha_9\" rel=\"nofollow\">https:&#x2F;&#x2F;perfectwiki.page&#x2F;p&#x2F;iOeyfUha_9</a>) | $181K base + 15% bonus index<p>At GiveDirectly, we send cash directly to people living in extreme poverty, no strings attached. It&#x27;s one of the most rigorously studied ways to address global poverty, with 20+ randomized controlled trials behind it, and we&#x27;ve delivered over $1B to more than 1.5 million people across 15 countries.<p>Your work will translate directly into money in the hands of people who need it. We&#x27;re in a phase of tremendous growth (aiming to 5X delivery YoY) and you&#x27;ll help build the systems for offline data collection in low network rural villages, fraud detection and prevention, KYC, and payments.<p>Apply here: <a href=\"https:&#x2F;&#x2F;job-boards.greenhouse.io&#x2F;givedirectly&#x2F;jobs&#x2F;4558349005\" rel=\"nofollow\">https:&#x2F;&#x2F;job-boards.greenhouse.io&#x2F;givedirectly&#x2F;jobs&#x2F;455834900...</a>",
+   "time": 1790905605,
+   "type": "comment"
+  },
+  {
+   "by": "hackily",
+   "id": 49924974,
+   "kids": [
+    49994812
+   ],
+   "parent": 49922569,
+   "text": "Curai | Remote (US) | Full-time | <a href=\"https:&#x2F;&#x2F;curaihealth.com\" rel=\"nofollow\">https:&#x2F;&#x2F;curaihealth.com</a><p>We&#x27;re building AI agents to expand access to affordable, and high quality healthcare. We run a vertically integrated primary and urgent care clinic and are actively building an agentic platform focused improving longitudinal care outcomes.<p>We&#x27;re hiring engineers to work across patient and clinician experiences, production AI systems, and the platforms that help people discover and access care.<p>* Sr Software Engineer, Full-Stack: <a href=\"https:&#x2F;&#x2F;jobs.lever.co&#x2F;curai&#x2F;46e0dd2f-c1dd-4ca2-9095-5b45f477b656\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.lever.co&#x2F;curai&#x2F;46e0dd2f-c1dd-4ca2-9095-5b45f477...</a><p>* Sr Software Engineer, Agentic AI: <a href=\"https:&#x2F;&#x2F;jobs.lever.co&#x2F;curai&#x2F;cd31b67b-d83c-466a-ac55-cfa4c2ec4237\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.lever.co&#x2F;curai&#x2F;cd31b67b-d83c-466a-ac55-cfa4c2ec...</a><p>* Sr Software Engineer, Marketing Platform: <a href=\"https:&#x2F;&#x2F;jobs.lever.co&#x2F;curai&#x2F;b157298e-4dc7-4594-a9c4-29f0dec4bfa4\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.lever.co&#x2F;curai&#x2F;b157298e-4dc7-4594-a9c4-29f0dec4...</a><p>Tech stack: Agents SDK, Braintrust, Python, React, React Native&#x2F;Expo, AWS, Postgres, DynamoDB, Docker, Terraform.",
+   "time": 1790877755,
+   "type": "comment"
+  },
+  {
+   "by": "justicz",
+   "id": 49926244,
+   "parent": 49922569,
+   "text": "Charge Robotics | Multiple Roles | Full-time | Onsite | SF Bay Area<p>Hi HN! We’re a YC-backed, Series-A startup building robots that build large-scale solar farms.<p>We just published a new video of our production system here! <a href=\"https:&#x2F;&#x2F;youtu.be&#x2F;ix0oMgqTfko\" rel=\"nofollow\">https:&#x2F;&#x2F;youtu.be&#x2F;ix0oMgqTfko</a><p>It turns out that construction companies literally can&#x27;t build solar fast enough, so what we&#x27;re doing is a crucial part of switching the grid over to renewable generation.<p>You’ll be a key contributor, helping bring our next generation of mobile solar factory to life.<p>Come work with us if you love:<p>* Fast-paced prototype development with software and hardware components<p>* Making a positive climate impact through your work<p>* Hacking on massive construction equipment!<p>Lots of software and hardware jobs at the following link: <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;charge-robotics\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;charge-robotics</a><p>Please also feel free to reach out to me directly at contact-8@example.com",
+   "time": 1790884120,
+   "type": "comment"
+  },
+  {
+   "by": "digisign",
+   "id": 49924889,
+   "kids": [
+    49925810,
+    50025977
+   ],
+   "parent": 49922569,
+   "text": "Trustworthy Technology | Earth | Part Time | REMOTE | Anything<p>Hi, we are a small group trying to bring the &quot;trustworthy&quot; feature back to tech. Curating and building a FOSS+ toolset, storefront, and eventually online service—all to support freedom, privacy, and informed consent—on device and on the net.<p>We&#x27;ve written our thoughts and research down at: <a href=\"https:&#x2F;&#x2F;trustworthy.technology&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;trustworthy.technology&#x2F;</a> and we have a few geeks starting projects at: <a href=\"https:&#x2F;&#x2F;codeberg.org&#x2F;aol\" rel=\"nofollow\">https:&#x2F;&#x2F;codeberg.org&#x2F;aol</a><p>First off, you&#x27;ll notice that you&#x27;ve probably not heard about this project before.  Next, the message is a bit scattered, and the &quot;programmer art,&quot; while arguably not horrible isn&#x27;t winning any awards either, haha.<p>That&#x27;s where you come in.<p>You are one of the few folks who really cares about this stuff, and also a graphic&#x2F;product designer, or perhaps a digital marketer, communicator or &quot;people whisperer.&quot; (Being in the EU would be helpful as well, to work from the digital sovereignty angle, though not required.)  Geeks are welcome too.<p>Some of us are unemployed and currently donating our time. Maybe you are too, or retired&#x2F;cashed-out and bored. Consider this another FOSS-like project. We hope the store&#x2F;service will make money, but we&#x27;re not there yet.<p>Interested? Let&#x27;s chat at: <a href=\"https:&#x2F;&#x2F;trustytech.zulipchat.com&#x2F;join&#x2F;ivui3uglp2at3tyltau7jjnv&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;trustytech.zulipchat.com&#x2F;join&#x2F;ivui3uglp2at3tyltau7jj...</a><p>BTW, if&#x2F;when you join please say hi and let us know what kind of projects you&#x27;re interested in.",
+   "time": 1790877270,
+   "type": "comment"
+  },
+  {
+   "by": "somethingnew",
+   "id": 49925063,
+   "parent": 49922569,
+   "text": "Discord | Senior Software Engineer, Application Security | REMOTE (US West Coast) or San Francisco, CA | $196K-$245K base + equity<p>Discord is where communities and friend groups spend time together, on desktop, mobile, and now more and more inside games and third-party apps built on our platform. That surface area, plus a huge, engaged, occasionally adversarial user base, makes application security a genuinely hard and interesting problem here.<p>We are hiring a Senior Software Engineer to join the Application Security team. This is hands-on product engineering: building security features that protect user accounts, strengthening authentication and session security, and improving security-critical services. You will work directly with product teams to ship user-facing account security tools and address emerging threats.<p>Stack: Python primarily, some TypeScript&#x2F;React, some Rust, occasional JavaScript. Runs on GCP.<p>Looking for: hands-on AppSec experience (not just compliance-flavored security), comfort reading and writing code across languages, experience shipping production software, and sound judgment on prioritizing real risk over checklist security. Experience with authentication, passkeys, MFA, or session management is especially relevant.<p>Location: Remote from the US West Coast. If you are in the Bay Area, our SF office is an option. Relocation to the Bay Area is not required.<p>Interview process: recruiter call, coding round, HM interview, virtual onsite, decision.<p>Apply: <a href=\"https:&#x2F;&#x2F;discord.com&#x2F;jobs&#x2F;8656854002\" rel=\"nofollow\">https:&#x2F;&#x2F;discord.com&#x2F;jobs&#x2F;8656854002</a>",
+   "time": 1790878196,
+   "type": "comment"
+  },
+  {
+   "by": "fh973",
+   "id": 49924972,
+   "parent": 49922569,
+   "text": "QUOBYTE | Santa Clara, CA and Berlin, Germany | Full-time &#x2F; Remote | ONSITE | <a href=\"https:&#x2F;&#x2F;www.quobyte.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;www.quobyte.com&#x2F;</a><p>At <i>Quobyte</i> we are working on a highly scalable and fault-tolerant software storage system built around a parallel file system core. Our customers use us for large scale AI and HPC clusters in the enterprise and research, k8s and OpenStack infrastructures, and as a scalable backend for SaaS products. There are Quobyte clusters which span tens of thousands of machines and slurp 100s of GB&#x2F;s!<p>Under the hood, we have built a full-stack fault-tolerant parallel file system, with everything from kernel development over our own replicated database system design to distributed algorithms (Paxos!) and performance. In short: lots of real-world challenging and fun problems!<p>We work as a highly efficient engineering team, ship frequently, do code reviews, and have lots of unit and integration testing. If you’re passionate about systems, we might be the right place for you!<p>Berlin, Germany (onsite, please apply only if you already are in the EU):<p>* Software Engineer (with a passion for Systems, 60-100k EUR)<p>* QA Engineer (creative testing, test automation, release engineering, 60-100k EUR)<p>* Infrastructure Engineer (engineering and corporate infrastructure, 50-90k)<p>* Customer Success Engineer (50-90k)<p>For detailed job descriptions please and application process, please visit <a href=\"https:&#x2F;&#x2F;www.quobyte.com&#x2F;company&#x2F;careers\" rel=\"nofollow\">https:&#x2F;&#x2F;www.quobyte.com&#x2F;company&#x2F;careers</a> or write to work at quobyte.com.",
+   "time": 1790877737,
+   "type": "comment"
+  },
+  {
+   "by": "hannahrsmith",
+   "id": 49923784,
+   "kids": [
+    49999674
+   ],
+   "parent": 49922569,
+   "text": "Namespace | San Francisco, CA &#x2F; New York, NY &#x2F; Zurich, Switzerland &#x2F; Remote | Full-time | REMOTE or HYBRID | <a href=\"https:&#x2F;&#x2F;namespace.so\" rel=\"nofollow\">https:&#x2F;&#x2F;namespace.so</a><p>At Namespace, we’re building a global, vertically integrated infra stack (custom server racks, hypervisor, scheduler, and much more) for the next wave of software development.<p>We’re hiring for the following openings\n* Security Engineer\n* Product Engineer\n* Infrastructure Software Engineer\n* Customer-Facing Software Engineer\n* Engineering Lead<p>Today, we power software development for SpaceXAI, Ramp, Sierra, Fal, Vanta, Framer, ElevenLabs, and many more.<p>Find out more, and apply at: <a href=\"https:&#x2F;&#x2F;namespace.so&#x2F;careers\" rel=\"nofollow\">https:&#x2F;&#x2F;namespace.so&#x2F;careers</a> or write to contact-2@example.com",
+   "time": 1790871974,
+   "type": "comment"
+  },
+  {
+   "by": "samcheng",
+   "id": 49927692,
+   "kids": [
+    50086505,
+    50069502,
+    49987717,
+    49936252
+   ],
+   "parent": 49922569,
+   "text": "RINSE | REMOTE (US or Canada) or San Francisco, Los Angeles, Chicago, Boston, New York City, New Jersey, Seattle, Austin, Toronto, or Washington DC | Software Engineer | Full-Time | Salary: $80k-$200k USD | <a href=\"https:&#x2F;&#x2F;www.rinse.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.rinse.com</a><p>Rinse provides dry cleaning and laundry delivery services to customers in twelve metropolitan areas in the US and Canada. We have sophisticated logistics optimization software, a polished consumer product, and firm business fundamentals. We&#x27;re now over a decade old - this is a stable, yet consistently growing and innovating, company.<p>Our engineering team is distributed across the United States and internationally, and has been entirely remote for years now, but a desk can be provided in the above cities if you&#x27;d prefer.<p>We&#x27;re open to both newly-graduated engineers or more senior engineers, provided they meet our bar. We&#x27;re particularly interested in true full-stack engineers, with strong React &#x2F; Typescript &#x2F; CSS skills to complement comfort in a Python &#x2F; Django environment. We&#x27;re also seeking engineers with experience leveraging AI to automate complex operational processes.<p>This season, we&#x27;re particularly interested in new grads or junior engineers, to round out the team.<p>We&#x27;re also looking for people with experience manipulating video data at scale, for computer vision applications.  Similarly, we&#x27;re interested in adding people with experience building and managing MCP services.<p>You will join a high-caliber team where collaboration, honesty, and open communication are at the core of everything we do.<p>Search term bingo: Logistics, Django, Python, Optimization, React, React Native, Postgres, Mobile Engineer, Automation, Delivery, OR-tools, Forecasting, Vision, Physical AI, MCP",
+   "time": 1790892950,
+   "type": "comment"
+  },
+  {
+   "by": "tilecache",
+   "id": 49924016,
+   "parent": 49922569,
+   "text": "City Detect | Full Stack Product Engineer (Design &amp; Geospatial) | Tuscaloosa, AL | REMOTE (US) | Full-time | $110k–$159k + equity<p>City Detect uses AI and computer vision to map the physical world for cities. Sensors capture street-level conditions so local governments can find and respond to issues like blight and track how neighborhoods change over time. Founded in 2021, Series A, working with municipalities across Texas, California, Florida, and beyond.<p>We&#x27;re looking for a frontend-leaning full stack engineer with a strong eye for design to own the map-heavy parts of our product. That means interactive maps, spatial data explorers and dashboards that city staff use to make decisions.<p>Stack: React&#x2F;TypeScript, Python&#x2F;FastAPI on AWS Lambda, Aurora PostgreSQL + PostGIS. Experience with Mapbox, deck.gl, Leaflet, D3, vector tiles&#x2F;H3, or nation-scale OSM data is a big plus.<p>Mid to senior level. Small team, close work with the founders, real ownership.<p>Process: phone screen, portfolio&#x2F;design review, 1–2 technical conversations, references, then a chat with our CEO. No LeetCode.<p>Perks: unlimited PTO, health&#x2F;dental&#x2F;vision, $100&#x2F;mo wellness stipend, team retreats twice a year.<p>Apply: <a href=\"https:&#x2F;&#x2F;jobs.gem.com&#x2F;citydetect&#x2F;am9icG9zdDr5AWjF1AZ1UgSdc0I0OllI\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.gem.com&#x2F;citydetect&#x2F;am9icG9zdDr5AWjF1AZ1UgSdc0I0...</a>",
+   "time": 1790873078,
+   "type": "comment"
+  },
+  {
+   "by": "PolinaLu",
+   "id": 49930681,
+   "kids": [
+    49980451,
+    49959187
+   ],
+   "parent": 49922569,
+   "text": "Modash.io | Senior Product Engineer | Remote (Europe) | Full-time | €75k–110k | <a href=\"https:&#x2F;&#x2F;modash.io\" rel=\"nofollow\">https:&#x2F;&#x2F;modash.io</a><p>Modash helps brands find, manage, and pay creators - and helps creators earn a living.<p>The product looks simple on the surface. Underneath, we index 380M+ public creator profiles across Instagram, TikTok, and YouTube so that 1,700+ brands search, evaluate, manage, and pay creators without drowning in spreadsheets and tabs.<p>We&#x27;re looking for Senior Product Engineers who like owning ambiguous problems end-to-end. No perfectly shaped tickets. You talk to customers, understand messy workflows, make product decisions, ship, and own whether it actually works.<p>The problems we care about:\n- How do you make a 380M-profile dataset feel fast, trustworthy, and easy to explore?\n- How do you turn chaotic influencer marketing workflows into product that feels obvious?\n- How do you build tools that work for both small teams and brands like Stanley, Sennheiser, Birkenstock, and NordVPN??<p>We&#x27;re 85 people, raised an €11M Series A, and ARR is doubling every year. HQ is in Tallinn, engineering is fully remote across Europe.\nNo ticket factory. No seven layers of approval. Small teams, real ownership, hard product problems.<p>Engineering blog: <a href=\"https:&#x2F;&#x2F;modash.io&#x2F;engineering\" rel=\"nofollow\">https:&#x2F;&#x2F;modash.io&#x2F;engineering</a>\nApply: <a href=\"https:&#x2F;&#x2F;apply.workable.com&#x2F;modash&#x2F;j&#x2F;C1507B65C3\" rel=\"nofollow\">https:&#x2F;&#x2F;apply.workable.com&#x2F;modash&#x2F;j&#x2F;C1507B65C3</a>",
+   "time": 1790925212,
+   "type": "comment"
+  },
+  {
+   "by": "audio_video_io",
+   "id": 49926050,
+   "parent": 49922569,
+   "text": "Audio&#x2F;Video Collaboration company, worldwide | GMT-2 &lt;--&gt; GMT+2 | Remote | Full time or part time or contract<p>We have a new opening! We&#x27;re a dynamic truly-global team developing high-end audio and video collaboration tools.<p>A long-term opportunity exist to be the architect and team lead for a new version of a widely-used multimedia product based on existing proven patterns, but expanded to new platforms and capabilities. You must have a strong background in audio DSP, networked audio and cross-platform architecture. European timezone only.<p>We bring beautiful, complex systems to life. Our customers LOVE us. We have small teams: you work closely with the product owners and your input and expertise is meaningful and has an impact.<p>We&#x27;re a 100% remote company in business for many years supporting the film, media and broadcast industry. Celebrated for our attention to technical detail and for solving hard problems, we&#x27;re working on vital technology. There&#x27;s something interesting going on every day and you&#x27;d have the opportunity to be part of driving how the industry moves forward in a post-pandemic world. You&#x27;ll be part of a team of experts working 100% remotely.<p>You must have a strong background in audio DSP, networked audio and cross-platform architecture.<p>Please send resume to  contact-4@example.com that shows experience in the above-mentioned required areas and you are in timezone GMT-2 &lt;--&gt; GMT+2. We respond to all valid candidates. We strive for diversity and welcome all persons to apply. 4DWW possible. Family friendly &#x2F; flexi-time.",
+   "time": 1790883067,
+   "type": "comment"
+  },
+  {
+   "by": "mrmueller612",
+   "id": 49924509,
+   "parent": 49922569,
+   "text": "Yardstik | Multiple Open Roles | Minneapolis, MN (Hybrid)<p>- DevSecOps Engineer | $120,000 - $165,000 | apply at <a href=\"https:&#x2F;&#x2F;app.trinethire.com&#x2F;companies&#x2F;135023-yardstik&#x2F;jobs&#x2F;124640-devsecops-engineer\" rel=\"nofollow\">https:&#x2F;&#x2F;app.trinethire.com&#x2F;companies&#x2F;135023-yardstik&#x2F;jobs&#x2F;12...</a><p>- Senior Software Engineer | $120,000 - $200,000 | apply at <a href=\"https:&#x2F;&#x2F;app.trinethire.com&#x2F;companies&#x2F;135023-yardstik&#x2F;jobs&#x2F;121875-senior-software-engineer\" rel=\"nofollow\">https:&#x2F;&#x2F;app.trinethire.com&#x2F;companies&#x2F;135023-yardstik&#x2F;jobs&#x2F;12...</a><p>We just completed our Series B and are growing <a href=\"https:&#x2F;&#x2F;yardstik.com&#x2F;news-articles&#x2F;yardstik-raises-30m-in-series-b&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;yardstik.com&#x2F;news-articles&#x2F;yardstik-raises-30m-in-se...</a><p>Yardstik is a start-up software company with a mission of building trust and safety into the Internet Economy. The world of background screening, certification, and training has lacked innovation and we’re here to change that for our customers. Our enterprise-class technology allows us to provide a right-fit solution for our customers realistic for any platform, in any industry. Join us in our efforts to protect organizations and their people.<p>We are honored to have recently been named a MSPBJ Best Place to Work for the sixth year in a row and named to Newsweek’s America’s Greatest Startup Workplaces. Come be part of our amazing culture and join an environment where you can see and feel the impact of your work every day.",
+   "time": 1790875457,
+   "type": "comment"
+  },
+  {
+   "by": "nycmatty",
+   "id": 49923320,
+   "parent": 49922569,
+   "text": "Spade | Multiple Engineering, AI&#x2F;ML Data Science, Revenue, and Ops Roles | ONSITE NYC or REMOTE (US&#x2F;Can) | $130-240K+ (depending on role&#x2F;level) + equity<p>Spade is the data and AI platform for modern finance. We take messy transaction data and turn it into structured, verified records — with a platform, models, and tooling that help our customers use it everywhere it matters.<p>We&#x27;re looking for extraordinary builders to play a foundational role in a company designed for scale:<p><pre><code>  - Senior Platform Security Engineer\n\n  - Fullstack Engineer (Mid Level)\n\n  - Backend Engineer (Mid Level)\n\n  - Data Scientist - AI&#x2F;ML (Mid &amp; Sr Levels)\n\n  - Product Performance Analyst \n\n  - Account Executive - Enterprise, Mid Market, Fintech\n\n  - Account Manager - Enterprise\n\n  - Product Marketing Manager\n\n  - Executive Assistant to CEO&#x2F;COO\n</code></pre>\nWe&#x27;re well-funded by top investors (YC&#x2F;a16z&#x2F;OAK), and known for building intentional, inclusive culture. We offer competitive compensation (salary + equity) and comprehensive benefits. NYC roles are hybrid (2 days&#x2F;week in our dog-friendly Flatiron office).<p>If interested, please apply here (<a href=\"https:&#x2F;&#x2F;spade.com&#x2F;careers&#x2F;\">https:&#x2F;&#x2F;spade.com&#x2F;careers&#x2F;</a>) and mention this post.",
+   "time": 1790869904,
+   "type": "comment"
+  },
+  {
+   "by": "jawns",
+   "id": 49925526,
+   "parent": 49922569,
+   "text": "Octane | Senior Software Engineer, Decisioning | REMOTE (US only) or NYC&#x2F;Dallas | $130K to $170K base + bonus eligibility + employee stock options<p>Octane is unlocking the power of financial products for merchants and consumers. Our cutting-edge technology and innovative financial products empower businesses with more control and flexibility, enabling them to deliver seamless digital experiences, drive customer loyalty, and build long-term value.<p>We are hiring a Senior Software Engineer to build features and infrastructure for our decisioning (automated underwriting) team. Used by dealerships across the country, this product provides a streamlined workflow for dealerships to get fast, flexible financing to their customers. Working with a team of passionate, experienced engineers, you&#x27;ll work throughout the backend of our stack with technologies such as Python, Django, PostgreSQL.<p>Apply: <a href=\"https:&#x2F;&#x2F;octane.co&#x2F;o&#x2F;who-we-are&#x2F;careers&#x2F;jobs-open&#x2F;?gh_jid=7997608003&amp;gh_src=f2f474523us\" rel=\"nofollow\">https:&#x2F;&#x2F;octane.co&#x2F;o&#x2F;who-we-are&#x2F;careers&#x2F;jobs-open&#x2F;?gh_jid=799...</a>",
+   "time": 1790880444,
+   "type": "comment"
+  },
+  {
+   "by": "ksctrading",
+   "id": 49926811,
+   "parent": 49922569,
+   "text": "KSC Trading | Remote | Full-Time | Senior Backend Software Engineer | $200k to $250k USD Total Compensation + Benefits<p>KSC Trading is a proprietary algorithmic trading firm founded in 2020. The company creates software to engage in automated trading in sports and prediction markets. The focus has been on statistical arbitrage and liquidity provision. We are currently a team of two, expecting to grow to a team of six over the next year.<p>The role would include maintaining and expanding the trading infrastructure. Example projects would be to integrate new exchanges and data sources, normalize market data feeds, optimize backtest performance, and build systems to monitor and analyze live trading. The current tech stack is based on Java, Google Cloud Platform, and Postgres.<p>Location: Remote with at least 4 hours overlap with US east coast working hours.<p>The company donates 20% of its profits. To apply reach out at contact-5@example.com with your resume.",
+   "time": 1790887175,
+   "type": "comment"
+  },
+  {
+   "by": "leishman",
+   "id": 49923010,
+   "kids": [
+    49953472
+   ],
+   "parent": 49922569,
+   "text": "River | Staff Engineers (Elixir) | NYC or REMOTE (US, Europe, South America) | Full-Time | $200K-$250K + equity | <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;river?utm_source=Zp9nJyqvd4\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;river?utm_source=Zp9nJyqvd4</a>\nI&#x27;m Alex, founder and CEO of River. I also wrote the first line of code and still ship PRs.<p>River is a client-first Bitcoin-only financial institution building the financial app people use every day to save in bitcoin and spend in dollars. We custody over 33,000 BTC, serve individuals and businesses across the U.S., and are profitable. We publish cryptographic proof of reserves monthly and our company financials annually.<p>Here&#x27;s what our engineering team is working on:<p><pre><code>  - Real-time Bitcoin and USD payments, trading, and settlement on an Elixir monolith with a unified GraphQL API\n  - Next-generation Bitcoin custody with quorum signing, key ceremonies, and geo-redundant infrastructure\n  - Scaling our ML&#x2F;AI systems (Python, PyTorch, XGBoost, LLMs) to automate operations and tackle fraud&#x2F;risk\n  - A ground-up React and React Native rewrite of our consumer app\n  - Porting our Lightning Network infrastructure from Go into Elixir\n</code></pre>\nWe&#x27;re hiring:\n  - Staff Software Engineer (Elixir) | $200K-$250K<p>Apply at <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;river&#x2F;610f652b-bdb9-4d82-9973-680babe16a07\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;river&#x2F;610f652b-bdb9-4d82-9973-680ba...</a>",
+   "time": 1790868644,
+   "type": "comment"
+  },
+  {
+   "by": "nherment",
+   "id": 49931362,
+   "parent": 49922569,
+   "text": "EggAI | IT Operations Lead, Software and Platform engineers | REMOTE (EU) | Full-time preferred. Contract possible.\nWe are a small boutique consultancy and are quite experienced. A lot of us have extensive consultant experience. You will join a small, highly skilled remote team of engineers and transformation practitioners working at the forefront of enterprise AI.<p>We use AI for both development and in our solutions. We are looking for engineers that are critical thinkers, understand the limitations of AI but also where it can have a positive impact.<p>Apply at: <a href=\"https:&#x2F;&#x2F;grnh.se&#x2F;wr97lgu2teu\" rel=\"nofollow\">https:&#x2F;&#x2F;grnh.se&#x2F;wr97lgu2teu</a><p>Our website: <a href=\"https:&#x2F;&#x2F;egg-ai.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;egg-ai.com&#x2F;</a>",
+   "time": 1790931641,
+   "type": "comment"
+  },
+  {
+   "by": "beaconai",
+   "id": 49923640,
+   "parent": 49922569,
+   "text": "Beacon AI | 3 days hybrid in San Carlos, CA | <a href=\"https:&#x2F;&#x2F;beaconai.co&#x2F;careers\" rel=\"nofollow\">https:&#x2F;&#x2F;beaconai.co&#x2F;careers</a><p>Due to U.S. export control regulations, we can only hire U.S. Persons (U.S. citizens, Green Card holders, lawful permanent residents, or individuals granted asylum or refugee status).<p>Beacon AI builds intelligent systems that make aviation safer and more autonomous. We’ve completed multiple DoD programs and are expanding our team with exceptional technical leaders to push the boundaries of human-machine collaboration in the cockpit. At Beacon, you will lead by example, mentoring and growing a small team of talented engineers (typically 1–2 to start) while staying hands-on in design and execution. You’ll help shape critical systems that advance aviation safety and autonomy, working alongside a team that values effort, creativity, and accountability.<p>We’re hiring Senior&#x2F;Lead Engineers with 5+ YOE who love solving complex problems. At Beacon, you’ll own your work end-to-end, from prototype to deployment, and literally see your code take flight in real world aviation environments! Roles:<p>++ iOS Engineer [Tech Stack: Swift, SwiftUI, UIKit, Mapbox]<p>++ Senior Security Engineer [FedRAMP ATO&#x2F;SSP or DoD IL4&#x2F;IL5, AWS&#x2F;GovCloud]<p>++ Infra&#x2F;Backend Engineer [Tech Stack: AWS]<p>++ WebApp&#x2F;FrontEnd Engineer [Tech Stack: Python, Typescript, React]<p>++ Lead Autonomy&#x2F;Robotics Engineer [Tech Stack: C++, Python, iOT]",
+   "time": 1790871292,
+   "type": "comment"
+  },
+  {
+   "by": "azaslavsky",
+   "id": 49929563,
+   "parent": 49922569,
+   "text": "Stoke Space | ONSITE in Seattle, WA &#x2F; Moses Lake, WA &#x2F; Cape Canaveral, FL | Software Engineer | Full-Time, Internship | Salary: $98k-$289k USD | <a href=\"https:&#x2F;&#x2F;www.stokespace.com\" rel=\"nofollow\">https:&#x2F;&#x2F;www.stokespace.com</a><p>Company: At Stoke, we believe a thriving space economy will enable a vibrant, sustainable, and equitable future here on Earth. That is why we’re building Nova, our fully and rapidly reusable launch vehicle. Designed for daily flight, Nova tackles the core challenges of space transportation by reducing cost, increasing availability, and improving reliability. By radically lowering launch costs and increasing flight cadence, we’re helping create a truly scalable space industry.<p>Technologies: The team I&#x27;m on, Vehicle Software, makes a full in house control stack (firmware, flight computer, autonomy, ground support) in Rust. Data collected from our operations is served by a blazing fast front end written in Typescript, Svelte, and WASM, served by a Rust API. Our launch-day interface is in LabVIEW.<p>Roles: For full-time, we are currently hiring for a Rust-based controls engineer, a front-end engineer with experience in the stack above, and a strong software engineer with interest in working in both Rust and LabVIEW. We are also hiring software integration engineers in Kent and Moses Lake. On the intern side, we are currently looking for talented interns for our summer and fall 2027 classes (~14 week terms from March to September).<p>Apply at <a href=\"https:&#x2F;&#x2F;www.stokespace.com&#x2F;open-roles?department=Software\" rel=\"nofollow\">https:&#x2F;&#x2F;www.stokespace.com&#x2F;open-roles?department=Software</a>",
+   "time": 1790911898,
+   "type": "comment"
+  },
+  {
+   "by": "CheckYourTotem",
+   "id": 49928396,
+   "parent": 49922569,
+   "text": "ARTIFICIAL ANALYSIS | MTS, Forward Deployed Engineer + more | San Francisco, CA (ON-SITE, 5 days) or Melbourne, Australia (ON-SITE, 3 days) | Full-time | <a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;careers\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;careers</a><p>We&#x27;re an independent AI benchmarking company. We benchmark language models, inference providers, hardware, image&#x2F;video and speech, and our Intelligence Index is widely cited when new models launch. Team of ~50, backed by Nat Friedman, Daniel Gross, Andrew Ng and others.<p>The people who build our evals also work directly with the AI labs, often on pre-release models. Flat structure, lots of ownership.<p>Main hiring needs:<p>* Forward Deployed Engineer (FDE), Language Models: run our LLM benchmarking stack and work directly with the labs<p>* Member of Technical Staff (MTS), Language Model Evaluations: build frontier evals (datasets, harnesses, benchmarks)<p>* MTS, Inference: benchmark speed, quality and price across serverless inference providers<p>* MTS, Hardware: benchmark GPUs, TPUs and custom silicon<p>* MTS, Speech: own our TTS, STT and speech-to-speech evals<p>Also hiring for media generation, full stack, ML engineering, robotics and product roles.<p>Apply at <a href=\"https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;careers\" rel=\"nofollow\">https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;careers</a>.",
+   "time": 1790899046,
+   "type": "comment"
+  },
+  {
+   "by": "Austin_Conlon",
+   "id": 49924165,
+   "parent": 49922569,
+   "text": "SwingVision | Berkeley, CA | Full time + Internships<p>SwingVision uses computer vision to turn a single phone camera into an automated stats, highlights, and line-calling system for tennis, pickleball, and padel. Models run on-device in real time, and the app won an Apple Design Award for Innovation. We&#x27;re growing the ML and product teams.<p>- Head of Machine Learning: <a href=\"https:&#x2F;&#x2F;jobs.deel.com&#x2F;swingvision&#x2F;job-details&#x2F;c2cc0f23-3e59-4c03-849e-d53e7567a3fd&#x2F;overview\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.deel.com&#x2F;swingvision&#x2F;job-details&#x2F;c2cc0f23-3e59-...</a><p>- Machine Learning Engineer: <a href=\"https:&#x2F;&#x2F;jobs.deel.com&#x2F;swingvision&#x2F;job-details&#x2F;cc271cef-58f7-45f5-9f1e-f8df9646fb9f&#x2F;overview\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.deel.com&#x2F;swingvision&#x2F;job-details&#x2F;cc271cef-58f7-...</a><p>- Head of Product: <a href=\"https:&#x2F;&#x2F;jobs.deel.com&#x2F;swingvision&#x2F;job-details&#x2F;cb631dcb-1a80-4678-ab29-0ec2853c5ee4&#x2F;overview\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.deel.com&#x2F;swingvision&#x2F;job-details&#x2F;cb631dcb-1a80-...</a><p>- Machine Learning Intern: <a href=\"https:&#x2F;&#x2F;jobs.deel.com&#x2F;swingvision&#x2F;job-details&#x2F;0597eeac-eded-4d42-80de-5a109862c642&#x2F;overview\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.deel.com&#x2F;swingvision&#x2F;job-details&#x2F;0597eeac-eded-...</a><p>- Data Labeling Intern: <a href=\"https:&#x2F;&#x2F;app.deel.com&#x2F;job-boards&#x2F;swingvision&#x2F;job-details&#x2F;a9a74832-e3a2-4167-b289-b67594fd93d1\" rel=\"nofollow\">https:&#x2F;&#x2F;app.deel.com&#x2F;job-boards&#x2F;swingvision&#x2F;job-details&#x2F;a9a7...</a>",
+   "time": 1790873754,
+   "type": "comment"
+  },
+  {
+   "by": "jaredsilver",
+   "id": 49923870,
+   "kids": [
+    49929492,
+    49929377
+   ],
+   "parent": 49922569,
+   "text": "Brilliant.org | Senior&#x2F;Staff Software Engineer (Interactives) | Remote (North America), SF, NYC | Full-time | $180k-$250k | <a href=\"https:&#x2F;&#x2F;brilliant.org\" rel=\"nofollow\">https:&#x2F;&#x2F;brilliant.org</a><p>In a world of cognitive offloading, Brilliant&#x27;s AI tutor gets kids to actually think. The graphical canvas is interactable by both the learner and their tutor, leading to pedagogically-rich interactions.<p>We&#x27;re hiring an interactive-focused engineer to craft the building blocks that power this experience. Each interactive exposes an API used by learning designers, our authoring agents, and the tutor itself. And every configuration those APIs can produce has to be a correct, solvable, meaningful puzzle. It&#x27;s a tricky technical problem with a big payoff for our learners.<p>Engineers at Brilliant think about both &quot;building the right thing&quot; AND &quot;building the thing right&quot; while pursuing high standards of excellence for ourselves, our product, and our codebase.<p>If you&#x27;d like to do the best work of your career while changing how the world learns, apply here: <a href=\"https:&#x2F;&#x2F;brilliant.org&#x2F;careers\" rel=\"nofollow\">https:&#x2F;&#x2F;brilliant.org&#x2F;careers</a>.",
+   "time": 1790872330,
+   "type": "comment"
+  },
+  {
+   "by": "_zachs",
+   "id": 49925644,
+   "kids": [
+    49926072,
+    49926013
+   ],
+   "parent": 49922569,
+   "text": "MeritFirst | Senior Software Engineer | Austin, TX (ONSITE) | Full-time<p>MeritFirst helps companies hire on demonstrated ability instead of pedigree. Candidates take realistic work-sample assessments, and employers get a signal they can trust more than a resume. We are backed by 8VC and Slow Ventures.<p>The hard part is building a signal good enough to influence real hiring decisions: fair to candidates, predictive for employers, explainable, and hard to game.<p>What you&#x27;ll build:<p>- The product candidates use to prove what they can do<p>- The product employers use to find and hire them, and the scoring behind it<p>- The engineering bar the next hires will inherit, and helping us hire them<p>Stack: TypeScript, React, Next.js, Postgres.<p>We want people who have built and run real production software, debug from evidence, and do not need a fully specified roadmap. Early engineers, technical founders, and senior ICs do well here.<p>We use AI to move faster and to understand code better, but we do not blindly ship what it writes. You are expected to know and own every line you commit.<p>Start with the assessment: <a href=\"https:&#x2F;&#x2F;www.meritfirst.us&#x2F;candidate&#x2F;tests&#x2F;40bfae94-dbf6-43fd-8ac3-b804eee7ad47\" rel=\"nofollow\">https:&#x2F;&#x2F;www.meritfirst.us&#x2F;candidate&#x2F;tests&#x2F;40bfae94-dbf6-43fd...</a>",
+   "time": 1790880946,
+   "type": "comment"
+  },
+  {
+   "by": "mooreds",
+   "id": 49928755,
+   "parent": 49922569,
+   "text": "FusionAuth | Principal Software Engineer, Senior Java Engineers, Account Executive, Customer Support Manager | Varies between REMOTE (in USA, also in Europe but only for the account exec position) and ONSITE in Denver, CO, USA, details in each job desc | Salary ranges for the Principal Software Engineer it is 225k-270k, but the Euro positions don&#x27;t have them :(<p>At FusionAuth, our mission is to make authentication and authorization simple and secure for every developer building web and mobile applications. We want devs to stop worrying about auth and focus on building something awesome.<p>There are a lot of companies in the auth space, but we feel like we have something special:<p>* a relatively unique deployment model (self-host on-prem, run in your cloud or let us operate it for you in ours)<p>* A well designed API first approach; one customer compared our APIs to petrichor<p>* a mature product (the code base is nine+ years old and we&#x27;ve found and fixed a lot of the sharp edges around core login use cases; but don&#x27;t worry, there are plenty more features to add)<p>* a full featured free-as-in-beer version which makes the sales cycle easier; prospects often come in having prototyped an integration<p>Our core software is commercial. We open source much of our supporting infrastructure. Technologies and standards that you will work with: modern Java, PostgreSQL, Docker, Kubernetes, MySQL, OAuth, SAML, OIDC.<p>Learn more, including benefits and salaries, and apply here: <a href=\"https:&#x2F;&#x2F;fusionauth.io&#x2F;careers&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;fusionauth.io&#x2F;careers&#x2F;</a> ( Click&#x2F;tap the &#x27;View open positions&#x27; orange button. )",
+   "time": 1790902619,
+   "type": "comment"
+  },
+  {
+   "by": "samsullivan",
+   "id": 49926872,
+   "kids": [
+    49963430,
+    49931544
+   ],
+   "parent": 49922569,
+   "text": "Cardog | Toronto, Ontario | ONSITE, HYBRID, REMOTE (role-dependent) | Full-time | <a href=\"https:&#x2F;&#x2F;cardog.app&#x2F;careers\" rel=\"nofollow\">https:&#x2F;&#x2F;cardog.app&#x2F;careers</a><p>Cardog turns raw vehicle data into facts you can check: VIN decode, market price, recalls, and what the car&#x27;s own modules report. Insurers, dealers, manufacturers and the public bodies that register vehicles all use it. We&#x27;re a small team and every engineer owns a whole area.<p>Data\n- Data Platform Engineer (Remote). Own the datasets: government files, manufacturer filings, dealer listings, signals from the vehicle. Decide which source wins when two disagree, and be able to prove it. SQL first, entity resolution, tens of millions of rows. Postgres, TypeScript, Workers, R2.\n- VIN Decode Engineer (Remote). Own decode accuracy. Read manufacturer filings line by line, write the patterns, and test them against millions of real VINs. For people who are obsessive about correctness. TypeScript, Postgres.<p>Design\n- Design Engineer (Remote). Own the component library and the screens built on it. Dense data, and making uncertain or missing values look uncertain. You design in the browser and you merge it yourself. React, Next.js, Tailwind.\n- Founding Engineer, Dealer Platform (Toronto &#x2F; Remote). First engineer on software for dealer groups. Time in stores, then ship it the same week. Strong Postgres, multi-tenant.<p>Business\n- Account Executive (Toronto &#x2F; Remote). Enterprise and public-sector sales cycles measured in quarters. Run technical first calls alone and pull your own numbers in SQL.\n- Policy &amp; Standards Lead (Ontario). Represent us in the consultations and standards bodies writing the rules for vehicle data. Closer to counsel than comms.<p>Field\n- Hardware Engineer, Vehicle Interface (Toronto). Own the diagnostic-port device: board, firmware, enclosure, from bench to a unit on a dealer lot. C or Rust, CAN at the frame level, UDS&#x2F;ISO-TP against real cars.\n- Forward Deployed Engineer (Ontario). Take named accounts from the first meeting to a running system. TypeScript, SQL, and some time under dashboards.<p>Apply on the page (each role takes applications in place) or write to contact-9@example.com.",
+   "time": 1790887524,
+   "type": "comment"
+  },
+  {
+   "by": "CatRunway",
+   "id": 49930066,
+   "parent": 49922569,
+   "text": "Runway | Remote (see below) | Full-time | <a href=\"https:&#x2F;&#x2F;runway.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;runway.com&#x2F;</a> Runway is building foundational Real-World Intelligence that can understand, simulate and act in the world. We offer products and services built on-top of this intelligence to empower individuals and organizations to do more in the world. We&#x27;re hiring across multiple roles, some specifically:<p>Backend Engineer, API (remote): <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;runway-ml&#x2F;8489a08a-f0cf-4418-968c-c7c803d538bc\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;runway-ml&#x2F;8489a08a-f0cf-4418-968c-c...</a><p>Engineering Manager, API (remote): <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;runway-ml&#x2F;b5d136bb-4143-400b-914a-0ae7377ad8ed\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;runway-ml&#x2F;b5d136bb-4143-400b-914a-0...</a><p>Senior IT Engineer (SF, Seattle): <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;runway-ml&#x2F;1045dd51-cdaa-4d3f-9d25-bebce9f40a44\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;runway-ml&#x2F;1045dd51-cdaa-4d3f-9d25-b...</a><p>Robotics Engineer (NYC): <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;runway-ml&#x2F;0f1c42db-8bbf-4e69-a17c-b6f45244605d\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;runway-ml&#x2F;0f1c42db-8bbf-4e69-a17c-b...</a><p>Sr Mgr&#x2F;Director, Developer Platform(remote US): <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;runway-ml&#x2F;90a95d63-ce92-42c4-a3dc-51f0f7cd281b\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;runway-ml&#x2F;90a95d63-ce92-42c4-a3dc-5...</a><p>And many more: <a href=\"https:&#x2F;&#x2F;runway.com&#x2F;careers\" rel=\"nofollow\">https:&#x2F;&#x2F;runway.com&#x2F;careers</a>",
+   "time": 1790918201,
+   "type": "comment"
+  },
+  {
+   "by": "bill_duckduckgo",
+   "id": 49924674,
+   "kids": [
+    49934236,
+    49930025
+   ],
+   "parent": 49922569,
+   "text": "DuckDuckGo - we are looking for candidates that are excited to join us on a mission to raise the standard of trust online. All of our roles are fully-remote, except where specific locations are noted.\nS\nenior Web Security Engineer, Browser Platform - $178,500 USD + equity \n<a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;a447e823-fd8f-438f-909\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;a447e823-fd8f-438f-909</a>...<p>Senior Backend Engineer - $178,500 USD + equity <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;53022b02-da3d-4fda-8273-c897d27ed50d?utm_source=1DKZJgG9d9\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;53022b02-da3d-4fda-827...</a><p>Staff Data Scientist - $222,033 USD annually + equity <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;9c381171-f346-4d7a-876a-509fe046760f?utm_source=1DKZJgG9d9\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;9c381171-f346-4d7a-876...</a><p>Director, Data Science - $243,800 USD + equity <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;0269aeaa-8d8f-4c8d-b785-57afac67f4ff?utm_source=1DKZJgG9d9\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;0269aeaa-8d8f-4c8d-b78...</a><p>Director, Privacy Engineering- $243,800 USD + equity <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;494caa52-2916-49f0-9c4f-5fb46bb48d6e?utm_source=1DKZJgG9d9\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;494caa52-2916-49f0-9c4...</a><p>Director, Paid Marketing (Subscriptions) - (Remote within USA) - $243,800 USD + equity <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;f8570953-8ea3-4955-bfbf-dd67a56df5f5?utm_source=1DKZJgG9d9\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;f8570953-8ea3-4955-bfb...</a><p>Senior Growth Marketing Manager (Subscriptions) (Remote within USA) - $178,500 USD + equity <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;ec51a831-c582-425c-a8cb-3b0bb304e1e0?utm_source=1DKZJgG9d9\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;ec51a831-c582-425c-a8c...</a><p>Senior Product Partnerships Manager (Remote within USA or Canada) - $200,267 USD + equity <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;dc1027ae-8f6a-44eb-b116-f945d2f95fad?utm_source=1DKZJgG9d9\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;duck-duck-go&#x2F;dc1027ae-8f6a-44eb-b11...</a>",
+   "time": 1790876257,
+   "type": "comment"
+  },
+  {
+   "by": "kevinsane",
+   "id": 49925545,
+   "parent": 49922569,
+   "text": "Hestus | Machine Learning Engineer (Python, ML) | Peninsula (Onsite) | Full-time | $150k–$200k + equity | YC-funded<p>We&#x27;re building AI-powered CAD tools to transform hardware development — think next-gen design workflows powered by custom ML models. We&#x27;re a fast-moving startup, working with bleeding-edge tech at the intersection of mechanical engineering and AI.<p>We&#x27;re looking for a versatile ML engineer to help us scale: develop and deploy custom models and prototype tools that make complex design work simpler and faster.<p><a href=\"https:&#x2F;&#x2F;www.hestus.co&#x2F;careers\">https:&#x2F;&#x2F;www.hestus.co&#x2F;careers</a> for more information",
+   "time": 1790880545,
+   "type": "comment"
+  },
+  {
+   "by": "dobrevd10",
+   "id": 49926228,
+   "kids": [
+    50069859,
+    49945554
+   ],
+   "parent": 49922569,
+   "text": "Trackerbot | Full-Stack Developer (Node.js) | REMOTE |  €35-45k&#x2F;year<p>Trackerbot.me is a profitable SaaS product used by thousands of eCommerce sellers to automate order tracking and fulfillment across marketplaces such as eBay and Amazon.<p>We&#x27;re a small engineering team of 3 (including me, the CTO&#x2F;co-owner), so this is a hands-on role with a lot of ownership. You&#x27;ll work directly on the product and take features from idea to production.<p>Our stack is primarily Node.js &#x2F; JavaScript, PostgreSQL, Heroku, AWS&#x2F;S3, and Chrome Extensions.<p>We&#x27;re looking for someone with strong Node.js and PostgreSQL experience who is comfortable working independently on a production SaaS product. Experience with Heroku and especially Chrome extension development is a big plus.<p>The position is fully remote. We&#x27;re based in Sofia, Bulgaria, and also have an office here if you&#x27;re local and want to work in person occasionally.<p>Interview process: short intro call → small take-home assignment → discussion of your solution → offer.<p>No LeetCode and no six-round interview process.<p>Apply: email me at contact-1@example.com with your LinkedIn, GitHub, CV, or whatever best demonstrates your experience.",
+   "time": 1790884031,
+   "type": "comment"
+  },
+  {
+   "by": "PlantingSpace",
+   "id": 49931033,
+   "parent": 49922569,
+   "text": "PlantingSpace | Full-time | Remote (EU time zone) + Quarterly Meet-ups | <a href=\"https:&#x2F;&#x2F;planting.space\" rel=\"nofollow\">https:&#x2F;&#x2F;planting.space</a><p>We&#x27;re building a system that represents domain knowledge as modular probabilistic models — making analysis rigorous and transparent. Users can connect these models flexibly into larger structures. The system enforces consistency across them, and propagates uncertainty through each step. Our first applications are in finance and scientific research, with use cases ranging from equity valuation and distress monitoring, to particle physics.<p>We&#x27;re hiring for the following openings:\n* Technical Project Manager<p>* Backend Software Engineer<p>* Quantitative Modelling Engineer<p>* Analytic Learning Algorithm Researcher<p>* Product Managers and Business Development<p>* Domain Experts - Valuation, Quantitative Default-Probability, or Interest Rate Prediction Models: to collaborate on use cases, from opportunity validation through production<p>Find out more, and apply at: <a href=\"https:&#x2F;&#x2F;planting.space&#x2F;joinus&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;planting.space&#x2F;joinus&#x2F;</a>",
+   "time": 1790928374,
+   "type": "comment"
+  },
+  {
+   "by": "reimertz",
+   "id": 49933969,
+   "kids": [
+    49943317
+   ],
+   "parent": 49922569,
+   "text": "HIFI Labs (<a href=\"https:&#x2F;&#x2F;hifilabs.co\" rel=\"nofollow\">https:&#x2F;&#x2F;hifilabs.co</a>) | Equity + Salary | San Francisco &#x2F; Remote (PST)  | Senior Fullstack Engineer &#x2F; Engineering Manager Americas<p>Join HIFI Labs and work on innovative projects with well known and iconic musicians. Past artist activations include Bruno Mars, John Legend, Linkin Park, Snoop Dogg &#x2F; Deathrow, Jisoo &#x2F; Zayn, Rüfüs Du Sol, Dua Lipa, Mike Shinoda. We&#x27;re looking for a Senior Fullstack Engineer passionate about design, user interactions, and privacy.<p>You&#x27;ll work using AI-assisted workflows building with TypeScript, React&#x2F;Next.js&#x2F;Expo&#x2F;Native, Firebase&#x2F;GCP deploying to Cloudflare. CI&#x2F;DI&#x2F;DevOps is a requirement.<p>You need to have worked in startups where you take on many hats and are comfortable designing, building and launching to production. a deep sense of ownership and self-drive is really important to us.<p>Process: interview with team, paid coding case, potential trial period<p>Sound like a fit? Email us at shout at hifilabs dot co",
+   "time": 1790951485,
+   "type": "comment"
+  },
+  {
+   "by": "jamesjyu",
+   "id": 49924556,
+   "kids": [
+    49924860,
+    49924572
+   ],
+   "parent": 49922569,
+   "text": "Sudowrite | <a href=\"https:&#x2F;&#x2F;sudowrite.com\" rel=\"nofollow\">https:&#x2F;&#x2F;sudowrite.com</a> | √ REMOTE (US) | √ PMF | √ PROFITABLE | Full-Time<p>Kind, smart, low-drama people, seeking the same to help make writing tools authors dream about.<p>Our users have published thousands of books using Sudowrite, and we&#x27;re building a sustainable company, not chasing unrealistic growth targets set by VCs.<p>* We help the next generation of storytellers tell better stories.<p>* We believe the future of writing is AI &amp; human collaboration.<p>* Co-founders both had prior exits.<p>—————————————————————<p>Hiring: Senior Mobile Developer<p>* Build imaginative tools that help writers turn ideas into stories.<p>* Work across the stack: from expressive, responsive interfaces and text editing to the systems and AI infrastructure behind them.<p>* You should have: Great taste and product sense, lots of agency, strong React and backend experience, and a sense of humor, adventure, and hope.<p>* Comp: $160K–$180K, equity, 401(k), profit sharing, retreats, and unlimited books.<p>APPLY MOBILE: <a href=\"https:&#x2F;&#x2F;sudowrite.com&#x2F;jobs&#x2F;mobile\" rel=\"nofollow\">https:&#x2F;&#x2F;sudowrite.com&#x2F;jobs&#x2F;mobile</a>",
+   "time": 1790875714,
+   "type": "comment"
+  },
+  {
+   "deleted": true,
+   "id": 49930136,
+   "kids": [
+    49932127,
+    49933145
+   ],
+   "parent": 49922569,
+   "time": 1790919182,
+   "type": "comment"
+  },
+  {
+   "by": "jgforbes",
+   "id": 49925469,
+   "kids": [
+    50025666,
+    49940042
+   ],
+   "parent": 49922569,
+   "text": "Descartes - Finale Inventory | Senior Software Engineer | REMOTE | Full-Time<p>Finale Inventory is a SaaS application that helps ecommerce sellers manage their operations efficiently. We integrate with over 25 other systems (Amazon, eBay, Shopify, QuickBooks, etc.) to give our customers a complete picture of their business.<p>We’re a remote-first team that has built a thriving business grounded on long term relationships with our customers and employees.<p>Our culture is focused on delighting our customers, honesty, transparency, learning and innovating with our colleagues and customers, and constant improvement.<p>You&#x27;ll be joining a team of 15 engineers spread across North America, South America, and Western Europe. We use continuous deployment practices to ship code to production several times per day and have a strong test driven development approach. Our technology stack is predominantly JavaScript (Node.js, React) with C++ used in select places for performance.<p>Interested? Contact Jason Forbes, Director of Software Development, contact-6@example.com.",
+   "time": 1790880176,
+   "type": "comment"
+  },
+  {
+   "by": "janosch_123",
+   "id": 49930470,
+   "parent": 49922569,
+   "text": "Metcor | AI Engineer | London, UK | hybrid | £120k | No visa sponsorship<p><a href=\"https:&#x2F;&#x2F;metcor.co.uk\" rel=\"nofollow\">https:&#x2F;&#x2F;metcor.co.uk</a><p>You will re-shape how real engineering work gets done at the UK&#x27;s leading facilities management company: how our jobs get scheduled, how we predict and prevent outages before they hit our clients. We are 600+ people serving thousands of client sites. Our competitors are watching AI happen. You will extend our lead.<p>You will be the second person in our AI team: what you build and how you build it becomes how Metcor does AI.<p>Your budget for AI tools is unlimited, as long as you can show the business outcomes.<p><a href=\"https:&#x2F;&#x2F;metcorgroup-my.sharepoint.com&#x2F;:u:&#x2F;g&#x2F;personal&#x2F;janosch_oppermann_metcor_co_uk&#x2F;IQDd6W4TpePUTKYnMJ1lEz36AbDvJMLb0vWfs1HRGB-XtfM\" rel=\"nofollow\">https:&#x2F;&#x2F;metcorgroup-my.sharepoint.com&#x2F;:u:&#x2F;g&#x2F;personal&#x2F;janosch...</a>",
+   "time": 1790923075,
+   "type": "comment"
+  },
+  {
+   "by": "jdgiese",
+   "id": 49926771,
+   "parent": 49922569,
+   "text": "Innolitics | <a href=\"https:&#x2F;&#x2F;innolitics.com&#x2F;join\" rel=\"nofollow\">https:&#x2F;&#x2F;innolitics.com&#x2F;join</a> | Remote | Full-Time<p>Innolitics&#x27; is helps bring AI-enabled regulated medical software onto the US market. We focus on righting high-quality, clearly documented code and helping our clients with regulatory submissions. We care about safety and cybersecurity.<p>We&#x27;re an organized, established team and have been in business 15 years, helping 100s of companies onto the market in radiology, cardiology, neurology, and other fields.<p>Principal Medical Device Software Engineer - $200,000–$250,000&#x2F;year + 10-12% bonus. Required 15+ years experience as a software engineer and 8+ years of experience in the medical device space.<p>Staff Medical Device Software Engineer - $170,000–$200,000&#x2F;year + 10-12% bonus. Requires 10+ years experience as a software engineer and experience going through at least one 510(k) or De Novo.",
+   "time": 1790886993,
+   "type": "comment"
+  },
+  {
+   "by": "relevant-ops",
+   "id": 49923964,
+   "kids": [
+    49938708
+   ],
+   "parent": 49922569,
+   "text": "Relevant Healthcare | Lead Engineer | Remote (US&#x2F;Canada only) | Full-time<p>Relevant builds a data platform that helps safety-net healthcare providers deliver better care using data from their electronic health records. Our customers are non-profit clinics called Community Health Centers. You can read more about them, us, and the role on our jobs page: <a href=\"https:&#x2F;&#x2F;relevant.healthcare&#x2F;jobs&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;relevant.healthcare&#x2F;jobs&#x2F;</a><p>We&#x27;re a small team (~25 overall). We&#x27;re bootstrapped (no external capital whatsoever, VC or otherwise) and profitable. We&#x27;ve got a modern tech stack (Rails, Typescript, Go, React, GraphQL, d3) and a healthy approach to both tech debt and work&#x2F;life balance… and we’re also a very nice group of people that get to work on interesting problems for some of the few unimpeachably good actors in healthcare!",
+   "time": 1790872776,
+   "type": "comment"
+  },
+  {
+   "by": "chadwittman",
+   "id": 49925300,
+   "kids": [
+    49972822,
+    50072511,
+    49928865
+   ],
+   "parent": 49922569,
+   "text": "applyapply | REMOTE (US) or Austin, TX | Full-time | <a href=\"https:&#x2F;&#x2F;applyapply.xyz\" rel=\"nofollow\">https:&#x2F;&#x2F;applyapply.xyz</a><p>I&#x27;m building applyapply — it runs a serious job search overnight: matching roles, tailored resumes, cover notes, and answers so applications take minutes instead of hours. Live product. <a href=\"https:&#x2F;&#x2F;applyapply.xyz\" rel=\"nofollow\">https:&#x2F;&#x2F;applyapply.xyz</a><p>Hiring two founding roles:<p>1) Founding Engineer — $140–170k + meaningful founding equity\nOwn the product end-to-end: sourcing, resume-per-posting pipeline, Chrome extension, reliability. Full-stack + LLM&#x2F;API work. Bias to ship; keep candidate achievements intact (no bland rewrites).\nApply: <a href=\"https:&#x2F;&#x2F;applyapply.xyz&#x2F;jobs&#x2F;founding-engineer\" rel=\"nofollow\">https:&#x2F;&#x2F;applyapply.xyz&#x2F;jobs&#x2F;founding-engineer</a><p>2) Founding Growth — $110–140k + meaningful founding equity\nOwn how people find applyapply: channels, content, experiments, conversion. Partner with eng on the product surfaces that drive adoption. You&#x27;ve grown a consumer&#x2F;prosumer product (or built something that spread without a big brand budget).\nApply: <a href=\"https:&#x2F;&#x2F;applyapply.xyz&#x2F;jobs&#x2F;founding-growth\" rel=\"nofollow\">https:&#x2F;&#x2F;applyapply.xyz&#x2F;jobs&#x2F;founding-growth</a><p>Both: remote US preferred, Austin OK.",
+   "time": 1790879314,
+   "type": "comment"
+  },
+  {
+   "by": "ostrzyciel",
+   "id": 49924869,
+   "parent": 49922569,
+   "text": "NeverBlink | Community &amp; Ecosystem Lead | Remote (EU)<p>We are building a HuggingFace &#x2F; npm for ontologies. Ontologies are what gives data meaning.<p>We are looking for people to get this tech into the hands of as many devs in AI &amp; data as possible. You don&#x27;t need to know what are ontologies, we can teach you that. Some background in agents or analytics preferred.<p>Apply if you like working with OSS communities, technical writing, and physical events (e.g., workshops at conferences). You get ownership over the process – you tell us how you want to run this.<p>All experience levels are welcome: <a href=\"https:&#x2F;&#x2F;app.dover.com&#x2F;apply&#x2F;98147191-8319-43cd-911f-98f678be33be&#x2F;faf8246c-0af5-45ab-a0c2-ea236ecc9df9&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;app.dover.com&#x2F;apply&#x2F;98147191-8319-43cd-911f-98f678be...</a>",
+   "time": 1790877177,
+   "type": "comment"
+  },
+  {
+   "by": "cuchoi",
+   "id": 49925489,
+   "kids": [
+    50045707,
+    49967915
+   ],
+   "parent": 49922569,
+   "text": "Enveritas (YC S18, non-profit) | Backend Software Engineer | Remote (Global) | <a href=\"https:&#x2F;&#x2F;enveritas.org&#x2F;jobs&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;enveritas.org&#x2F;jobs&#x2F;</a> Enveritas is a 501(c)(3) nonprofit working on sustainability issues facing smallholder coffee farmers. We collect field data in 30+ countries and build systems for analyzing risks in coffee, cocoa, and tea supply chains (including EUDR-related deforestation checks).<p>* Backend Software Engineer (Python, PostgreSQL&#x2F;PostGIS, Docker, AWS, Terraform) - $135-$155k -<a href=\"https:&#x2F;&#x2F;enveritas.org&#x2F;jobs&#x2F;backend-software-eng&#x2F;#10d7adef8us\" rel=\"nofollow\">https:&#x2F;&#x2F;enveritas.org&#x2F;jobs&#x2F;backend-software-eng&#x2F;#10d7adef8us</a> (worldwide remote)",
+   "time": 1790880296,
+   "type": "comment"
+  },
+  {
+   "by": "cpeterson42",
+   "id": 49922850,
+   "parent": 49922569,
+   "text": "Thunder Compute (YC S24) | C++ Systems, Infrastructure, BizOps | San Francisco (Onsite) | Full-time | <a href=\"https:&#x2F;&#x2F;www.thundercompute.com\">https:&#x2F;&#x2F;www.thundercompute.com</a><p>We&#x27;re building the VMware for GPUs. Most GPUs in the cloud sit idle a lot of the time because they&#x27;re bolted to one machine over PCIe. We decouple them.<p>Our virtualization layer is a userspace shim, loaded through LD_PRELOAD, that intercepts CUDA calls and ships them over the network to a host with a physical GPU somewhere else in the data center. Workloads run unchanged. When a process goes idle, the GPU detaches and gets reassigned, and reattaches in tens of milliseconds when it&#x27;s needed again. Think Ceph for GPUs: the GPU becomes a network resource a cluster-wide scheduler can pool and pack.<p>The hard part is making that fast. We&#x27;re within ~10% of native on most AI workloads, and it lets us serve ~1.8x more users on the same fleet. We run it in production as our own GPU cloud and sell it to enterprises with underutilized fleets.<p>Team is from Citadel Securities, Aquatic, Old Mission, AWS, and Bain. Series A, $17.5M raised from Matrix and Y Combinator.<p>Open roles:<p>- Software Engineer, C++ Systems ($215K-$325K + meaningful equity). Low-level, latency-sensitive work on the virtualization layer. Quant dev &#x2F; HFT background preferred: <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;thundercompute&#x2F;2efae53b-817c-43e7-9da3-72694813f608\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;thundercompute&#x2F;2efae53b-817c-43e7-9...</a><p>- Software Engineer, Infrastructure ($150K-$250K + meaningful equity). Go, Kubernetes, reliable systems at scale: <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;thundercompute&#x2F;927a922b-c607-4b0e-a6f2-451571a537f4\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;thundercompute&#x2F;927a922b-c607-4b0e-a...</a><p>- Business Operations Lead ($150K-$225K + meaningful equity): <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;thundercompute&#x2F;4f28e418-b77b-446e-a30e-6b5bed36c093\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;thundercompute&#x2F;4f28e418-b77b-446e-a...</a><p>If you&#x27;re cracked at building systems software and want to do something more meaningful than creating liquidity, reach out.<p>Email me at [redacted] and mention HN. I read every email.",
+   "time": 1790867934,
+   "type": "comment"
+  },
+  {
+   "by": "toolhouseAI",
+   "id": 49926232,
+   "parent": 49922569,
+   "text": "Toolhouse AI | Head of AI Sales &#x2F; AI Go To Market | SF, ATX, or REMOTE (US) | Full-time | $180k–$250k OTE + Equity | <a href=\"https:&#x2F;&#x2F;toolhouse.ai\" rel=\"nofollow\">https:&#x2F;&#x2F;toolhouse.ai</a><p>Toolhouse AI builds autonomous AI agents that execute complex, multi-step business operations and workflows across 1,000+ integrations...letting teams delegate repetitive tasks in plain language. We are model-agnostic and serving fast-growing companies and prosumer teams.<p>We&#x27;ve grown naturally in the last 7 months with a founder-led sales  motion this far.\nBut it wont stop here.\nWe need to take it to the next level!<p>We are hiring our first Head of Sales &#x2F; Go To Market to build and own our entire revenue engine from 0 to 1.<p>What you’ll do:<p>* Own end-to-end sales strategy, outbound pipeline generation, and enterprise deal closing.<p>* Design and execute our GTM motion for both mid-market&#x2F;enterprise buyers and self-serve expansions.<p>* Work closely with our engineering and product people to feed customer insights back into our product roadmap.<p>* Establish pricing, sales playbooks, customer success handoffs, and contract structures.<p>What we&#x27;re looking for:<p>* 5+ years of experience leading sales&#x2F;GTM in developer tools or B2B SaaS.<p>* Proven track record closing early-stage technical buyers, engineering leaders, and ops executives.<p>* High agency and hands-on execution: you love closing deals yourself before building out a team.<p>* Deep curiosity about AI, autonomous agents, and tool execution ecosystems.<p>*Stack &amp; Tools:* LI, Apollo, PHONE, Attio, Notion, Slack, plus our own suite of Toolhouse AI workers.<p>Apply:<p>Email us with a brief note on a zero-to-one GTM motion you&#x27;ve already led that you would use as a base of your strategy to contact-3@example.com (any other type of reach out will be flagged as spam - please mention this post when reaching out).",
+   "time": 1790884068,
+   "type": "comment"
+  },
+  {
+   "by": "sylvainkalache",
+   "id": 49926195,
+   "parent": 49922569,
+   "text": "Rootly | <a href=\"https:&#x2F;&#x2F;rootly.com&#x2F;\">https:&#x2F;&#x2F;rootly.com&#x2F;</a> | design, engineering, GTM, sales | SF Bay, Toronto, APAC, Remote<p>On-call, incident response, and AI SRE. Trusted by leading companies like NVIDIA, Dropbox, Canva, Figma, and more.<p>Hiring across marketing, engineering, product, GTM, and sales <a href=\"https:&#x2F;&#x2F;rootly.com&#x2F;careers\">https:&#x2F;&#x2F;rootly.com&#x2F;careers</a>",
+   "time": 1790883801,
+   "type": "comment"
+  },
+  {
+   "by": "Amir6",
+   "id": 49935587,
+   "kids": [
+    50045737,
+    49943332
+   ],
+   "parent": 49922569,
+   "text": "Wipro.com | Multiple roles - Software - AI - FDE - Cloud | Global (US&#x2F;CAN&#x2F;EU&#x2F;India) | on-site and remote<p>My company is hiring for multiple roles, and I&#x27;d like to offer internal referrals to qualified candidates from this community. I&#x27;m doing this purely because we need great talent—I don&#x27;t benefit personally from referrals. If you&#x27;re interested, feel free to send a brief introduction to contact info in my profile. I&#x27;ll follow up with my company email to discuss the opportunity further.<p>Check out the open roles here: <a href=\"https:&#x2F;&#x2F;careers.wipro.com&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;careers.wipro.com&#x2F;</a>",
+   "time": 1790959270,
+   "type": "comment"
+  },
+  {
+   "by": "BatonTrucking",
+   "id": 49924087,
+   "parent": 49922569,
+   "text": "Baton | San Francisco, CA (Hybrid) | Full-Time<p>Baton (baton.io) is Ryder&#x27;s in-house product development group focused on harnessing emerging technologies to redefine transportation and logistics. With $10B in freight under management, our technology reaches every part of the U.S. economy. We design and ship category-defining software that enables Ryder and its 50,000+ customers—including some of the world&#x27;s most well-known brands—to plan and execute freight intelligently, efficiently, and cost-effectively. Our work includes everything from customer-facing software to the data platform that will power the next era of innovation at Ryder.<p>Baton&#x27;s mission: enable supply chain on autopilot.<p>Ryder acquired Baton in 2022 to power its next wave of digital products. We operate at startup speed, with Fortune 500 reach. If you have a passion for solving complex problems and creating impact for the engine of the American economy, you&#x27;ll love it here.<p>Current openings at Baton:<p>* Staff Software Engineer - Infrastructure, Data Platform (hybrid, $260,000 - $350,000): <a href=\"https:&#x2F;&#x2F;grnh.se&#x2F;55wbfa9g7us\" rel=\"nofollow\">https:&#x2F;&#x2F;grnh.se&#x2F;55wbfa9g7us</a><p>* Software Engineer - Data Platform (hybrid, $162,000 - $216,000): <a href=\"https:&#x2F;&#x2F;grnh.se&#x2F;8pm4cytg7us\" rel=\"nofollow\">https:&#x2F;&#x2F;grnh.se&#x2F;8pm4cytg7us</a><p>* Software Engineer - Infrastructure, Data Platform (hybrid, $162,000 - $216,000): <a href=\"https:&#x2F;&#x2F;grnh.se&#x2F;wb558ncz7us\" rel=\"nofollow\">https:&#x2F;&#x2F;grnh.se&#x2F;wb558ncz7us</a><p>* Senior Product Manager, Machine Learning (hybrid, $190,000 - $240,000): <a href=\"https:&#x2F;&#x2F;grnh.se&#x2F;537yusl37us\" rel=\"nofollow\">https:&#x2F;&#x2F;grnh.se&#x2F;537yusl37us</a><p>* Software Engineer, MLOps - Machine Learning (hybrid, $162,000 - $216,000): <a href=\"https:&#x2F;&#x2F;grnh.se&#x2F;770pgzv17us\" rel=\"nofollow\">https:&#x2F;&#x2F;grnh.se&#x2F;770pgzv17us</a><p>* Software Engineer - Full Stack, Product Engineering (hybrid, $150,000 - $200,000): <a href=\"https:&#x2F;&#x2F;grnh.se&#x2F;zjf8nfrb7us\" rel=\"nofollow\">https:&#x2F;&#x2F;grnh.se&#x2F;zjf8nfrb7us</a>",
+   "time": 1790873408,
+   "type": "comment"
+  },
+  {
+   "by": "RitaSand",
+   "id": 49995549,
+   "kids": [
+    50180968,
+    50069019,
+    50022154,
+    50016684
+   ],
+   "parent": 49922569,
+   "text": "Mastra | AI Engineer | REMOTE (AMER or EMEA time zones) | Full-time\nMastra is the open-source TypeScript framework for building AI agents (agents, workflows, memory, evals, tracing). From the team behind Gatsby, YC-backed, <a href=\"https:&#x2F;&#x2F;github.com&#x2F;mastra-ai&#x2F;mastra\" rel=\"nofollow\">https:&#x2F;&#x2F;github.com&#x2F;mastra-ai&#x2F;mastra</a><p>Why: \nWe’re starting to build more and more agentic features into Mastra: Trace intelligence, and we’re working on various Agent Learning features to automatically self-improve agents (Autoevals + Suggestions, Rollouts). \nIn addition, we’ve been increasingly running Mastra primitives like memory on industry-standard benchmarks and using the results to fine-tune configuration.<p>You have:\nShipped agents and agentic applications into production\nTuned and tweaked them to improve accuracy\nYou need to be able to benchmark your results against existing datasets, or intelligently creating<p>Apply: {<a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;mastra&#x2F;531a3fe8-556f-4b83-bee7-20374f67f980\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;mastra&#x2F;531a3fe8-556f-4b83-bee7-2037...</a>} We get back to everyone.",
+   "time": 1791392367,
+   "type": "comment"
+  },
+  {
+   "by": "john-footprint",
+   "id": 49956481,
+   "kids": [
+    50104100
+   ],
+   "parent": 49922569,
+   "text": "Footprint | Rust Engineers (Backend, Infrastructure, Security) | New York, San Francisco | ONSITE | VISA (case by case) | $180K-$260K + equity<p>We build Percy, an agent that runs financial-crimes investigations for banks and fintechs. It clears false positives, escalates real risk, and writes the case narrative and audit record a regulator will read. Under it sits four years of identity infrastructure: verification, an AWS Nitro Enclave-backed vault for PII, and the APIs our customers call directly. The backend is Rust.<p>We&#x27;re hiring three Members of Technical Staff:<p>- Backend: the Rust APIs and services behind verification, vaulting, and the checks Percy runs. Production Rust is ideal; deep systems experience plus a real wish to learn it also works. Crypto or systems-security background counts for a lot.<p>- Infrastructure: own agent compute, isolation, deploys and observability across Rust services and long-running agents. Rust, Postgres&#x2F;Aurora, AWS (ECS&#x2F;Fargate), Pulumi&#x2F;Terraform, Datadog, OpenTelemetry.<p>- Security: protect identity data we vault on behalf of regulated banks and fintechs, and prove to auditors every step was done right.<p>Small, senior team. Backed by QED, Index and BoxGroup. Customers include FDIC- and OCC-regulated banks plus Bilt, Nuvei and MoonPay.<p>Apply: <a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;footprint\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;footprint</a>. I&#x27;m the recruiter and will answer questions in this thread.",
+   "time": 1791138330,
+   "type": "comment"
+  },
+  {
+   "by": "lg-propel",
+   "id": 50020012,
+   "parent": 49922569,
+   "text": "Propel Labs | Staff Full-Stack Engineer, Quality &amp; Delivery | Remote (North America hours) | Full-time | <a href=\"https:&#x2F;&#x2F;propellabs.ai\" rel=\"nofollow\">https:&#x2F;&#x2F;propellabs.ai</a><p>Hello HN, Lisa here from Propel! We&#x27;re a bunch of interdisciplinary builder-maker-designers leading a venture studio and building software for mining and deep-tech companies. Think IDEO for AI: a small senior team, direct CEO involvement, technical depth married with design craft. We are not a dev shop and not a consultancy, we&#x27;re not about scope or hours, we&#x27;re only about outcomes. We embed through the lifecycle of challenges and the same senior people stay on the problem.<p>AI agents have made engineering throughput cheap, so senior judgment is now the scarce asset: what to build, what to gate, what to trust to production. We&#x27;re looking for an experienced engineer to join our small crew and play a ~70&#x2F;30 build-to-lead role:\n- Raise the team’s bar without bureaucracy\n- Ship production code\n- Be the human PR review\n- Own the quality delivery system as a product\n- Ship spec-first\n- Orchestrate AI at staff level<p>Stack: TypeScript, React, Python, PostgreSQL, ECS&#x2F;Lambda, Terraform.<p>We work on fascinating projects with physical implications to the world but more importantly we just really don&#x27;t work with a*holes, I wake up happy to see my colleagues, the crew loves to laugh and we walk the walk.<p>Full role details: <a href=\"https:&#x2F;&#x2F;docs.google.com&#x2F;document&#x2F;d&#x2F;1R7rPplGTziBmvnKSocRRQ5Pg4cPhUUreny1DPx7y0Zs&#x2F;edit?usp=sharing\" rel=\"nofollow\">https:&#x2F;&#x2F;docs.google.com&#x2F;document&#x2F;d&#x2F;1R7rPplGTziBmvnKSocRRQ5Pg...</a><p>Email contact-7@example.com with a PR, design doc or postmortem you&#x27;re proud of, and why this role. Always happy to jump on short calls for a mutual sus-out. It&#x27;s a call for adventure, after all.",
+   "time": 1791551563,
+   "type": "comment"
+  },
+  {
+   "by": "woodrow",
+   "id": 49939371,
+   "parent": 49922569,
+   "text": "New Lantern | <a href=\"https:&#x2F;&#x2F;newlantern.ai\" rel=\"nofollow\">https:&#x2F;&#x2F;newlantern.ai</a> | Software engineers (backend and generalist product engineers, founding recruiter) | Full time in San Francisco, CA (ONSITE)<p>New Lantern is building an AI radiology resident—think Cursor for radiologists. Our application integrates the three software tools radiologists use all day [1], together with AI, to create a platform that saves radiologists toil and lets them focus on reading images and finding disease.<p>We are a series A startup with ~20 engineers (~40 total staff), have a number of live customers generating revenue, plenty of runway, and are backed by Benchmark, Anthropic, and other great investors. Our customers have told us they would cry if they couldn&#x27;t use our product anymore.<p>We&#x27;re hiring for backend and product engineering, as well as a founding recruiter to help us scale. You&#x27;ll work directly with our founder&#x2F;CEO, our staff radiologists, and our end users to build a product that radiologists rely on daily. You&#x27;ll have real ownership and autonomy, and ship meaningful work frequently.<p>I&#x27;m Steve, New Lantern&#x27;s Head of Engineering. If you&#x27;re interested or want to learn more, shoot me a note at (my HN username)@newlantern.ai. I&#x27;ve already hired one engineer from HN this year and interviewed many more!<p>[1] a radiology image archive &amp; viewer, a medical report dictation system, and work management system",
+   "time": 1790979920,
+   "type": "comment"
+  },
+  {
+   "by": "rmhsilva",
+   "id": 49932264,
+   "parent": 49922569,
+   "text": "Flok Health | Multiple roles | ONSITE | Cambridge UK | Series A<p><a href=\"https:&#x2F;&#x2F;www.flok.health\" rel=\"nofollow\">https:&#x2F;&#x2F;www.flok.health</a><p>Come help us build explainable AI for providing physiotherapy at scale.<p>Our core systems are a custom decision engine, interactive streaming video over WebRTC, and multiple internal tools to help us scale. We care a ton about high quality software and great UX - healthcare apps has a bad rep for being unpolished. Commercially, we partner with national healthcare systems to provide high quality care that patients love.<p>Over the next 18-24 months we are expanding our geographical and product footprint:<p>- Our infrastructure will need to mature\n- Our software will need to generalise as we treat more clinical conditions\n- Our collection of internal tools will need to grow<p>We&#x27;re hiring for generalist engineers. Our core stack is Python&#x2F;Rust&#x2F;Typescript, but all backgrounds welcome as long as you like ownership and responsibility.<p>Read more and apply at <a href=\"https:&#x2F;&#x2F;www.flok.health&#x2F;careers&#x2F;engineering-team\" rel=\"nofollow\">https:&#x2F;&#x2F;www.flok.health&#x2F;careers&#x2F;engineering-team</a> or find me online and DM me! We&#x27;re 4 days a week on-site in a beautiful farm-style office in Cambridgeshire.<p>Definitely mention you came from HN if you apply - will help you stand out against the flood of AI-generated applications we get these days.",
+   "time": 1790940253,
+   "type": "comment"
+  },
+  {
+   "by": "veraalb1",
+   "id": 49967489,
+   "kids": [
+    50022161
+   ],
+   "parent": 49922569,
+   "text": "Close | Backend Engineers, Sr. Software Engineer (Marketing) | REMOTE (US) \n<a href=\"https:&#x2F;&#x2F;close.com&#x2F;careers\" rel=\"nofollow\">https:&#x2F;&#x2F;close.com&#x2F;careers</a><p>Close is a CRM for small and midsize sales teams (11,000+ paying customers). In 2026 we shipped Chloe, our AI agent that makes sales calls and works inside the CRM.<p>Backend Engineers (Senior &#x2F; Staff). Python, Flask&#x2F;FastAPI, MongoDB, PostgreSQL, Elasticsearch. Two teams:\n- CRM: agentic enrichment, AI search, making the CRM usable by any MCP agent. Elasticsearch experience is a big plus.\n- Backend Platforms: a new team building paved roads for our engineers (API patterns, observability, Flask to FastAPI) and guardrails for agent-written code\nYou&#x27;ve shipped LLM features to real users and owned production systems.<p>Sr. Software Engineer, Marketing. Our first engineer dedicated to close.com (Astro, Sanity, Vercel). You&#x27;d own motion and interactivity, performance, SEO, and conversion tracking, and build tools so Marketing can ship without waiting on engineering. 5+ years building marketing sites, with Segment&#x2F;Amplitude-style analytics.",
+   "time": 1791219950,
+   "type": "comment"
+  },
+  {
+   "by": "KevinBongart",
+   "id": 49922899,
+   "parent": 49922569,
+   "text": "Mainmatter (<a href=\"https:&#x2F;&#x2F;mainmatter.com&#x2F;rust-consulting&#x2F;\" rel=\"nofollow\">https:&#x2F;&#x2F;mainmatter.com&#x2F;rust-consulting&#x2F;</a>) | REMOTE (EU) | Lead Rust Engineering Consultant | Full-time | 100–140k€<p>Mainmatter (<a href=\"https:&#x2F;&#x2F;mainmatter.com\" rel=\"nofollow\">https:&#x2F;&#x2F;mainmatter.com</a>), the company behind EuroRust (<a href=\"https:&#x2F;&#x2F;eurorust.eu\" rel=\"nofollow\">https:&#x2F;&#x2F;eurorust.eu</a>), is looking for an exceptional Rust engineering consultant to lead our team. You&#x27;ll be supporting international clients like Google, BMW, and Redis in adopting Rust: reviewing their codebase, recommending and implementing improvements, driving codebase migrations to Rust, and training their team on advanced Rust concepts.<p>- Must be located in the EU\n- Excellent Rust skills, including several years of using Rust in a production environment\n- Excellent engineering skills, ideally 10+ years of professional experience\n- Excellent English communication skills<p>The ideal candidate has spoken at conferences, ran workshops, written articles etc.<p>See the full job description and contact information here: <a href=\"https:&#x2F;&#x2F;mainmatter.notion.site&#x2F;Lead-Rust-Engineering-Consultant-2026-37464e58ddfa8065902adbe135671de0\" rel=\"nofollow\">https:&#x2F;&#x2F;mainmatter.notion.site&#x2F;Lead-Rust-Engineering-Consult...</a>",
+   "time": 1790868128,
+   "type": "comment"
+  },
+  {
+   "by": "henrikm85",
+   "id": 49925329,
+   "kids": [
+    49931373,
+    49925848
+   ],
+   "parent": 49922569,
+   "text": "Google | Senior Staff Software Engineer, CodeAI | Munich, Germany | On-site<p>The role is to help set technical direction for how we build and use coding agents at Google: agent infrastructure, making Googlers more productive with agents, and making the agents themselves better.<p>We’re especially looking for someone who has actually built agentic systems and has experience using them to make software development materially faster in a large engineering organization. This is not primarily a “follow the space” role — we want someone who has shipped these systems, learned what works and what doesn’t, and can use that experience to shape the next generation.<p>The space is moving very quickly and is competitive both inside Google and externally. We’re looking for someone highly creative who wants to challenge how things are done today, has strong technical judgment, and can turn ideas into working systems with the team.<p>A big part of the role is not just setting direction, but getting there: prototyping, building, iterating, and inspiring the team to rethink what is possible.<p>If that sounds interesting, please apply:<p><a href=\"https:&#x2F;&#x2F;www.google.com&#x2F;about&#x2F;careers&#x2F;applications&#x2F;jobs&#x2F;results&#x2F;87958496640672454-senior-staff-software-engineer-full-stack-codeai\" rel=\"nofollow\">https:&#x2F;&#x2F;www.google.com&#x2F;about&#x2F;careers&#x2F;applications&#x2F;jobs&#x2F;resul...</a>",
+   "time": 1790879453,
+   "type": "comment"
+  },
+  {
+   "by": "jfeola",
+   "id": 49933483,
+   "parent": 49922569,
+   "text": "Estee Lauder Companies | Staff Machine Learning Engineer | Long Island City - NY | Hybrid | Full-Time<p>As a Staff Machine Learning Engineer, you&#x27;re a player-coach: a strong hands-on contributor who also sets standards, reviews others&#x27; work, authors the designs others build against, and mentors the team. You design, build, test, and deploy production AI products and the platform beneath them, and you shape how we build and integrate AI systems — working with engineers, scientists, product managers, and domain experts to turn ambiguous problems into reliable, scalable deliverables.\nThe core of this role is engineering: agentic AI products and their platform, including stateful, transactional services where reliability and data-modeling rigor matter. Classical ML, statistics, and experimentation are valued and let us take on predictive and inference work when the roadmap calls for it — but you may spend long stretches purely on AI-product and platform engineering, so we&#x27;re looking for someone energized by that work.<p>Interview process: Recruiter call, meet hiring manager<p><a href=\"https:&#x2F;&#x2F;careers.elcompanies.com&#x2F;careers&#x2F;job&#x2F;1168273194779\" rel=\"nofollow\">https:&#x2F;&#x2F;careers.elcompanies.com&#x2F;careers&#x2F;job&#x2F;1168273194779</a>",
+   "time": 1790948898,
+   "type": "comment"
+  },
+  {
+   "by": "l1am0",
+   "id": 49932525,
+   "parent": 49922569,
+   "text": "Proxima Fusion | Senior Software Engineer (Dev Platform) | Munich, Germany | ONSITE | Full-time<p>We&#x27;re building the world&#x27;s first commercial stellarator fusion power plant. First spin-out from the Max Planck Institute for Plasma Physics, based on Wendelstein 7-X (the largest stellarator ever built), €650M+ raised, teams in Munich, Zurich and Oxford.<p>Finding a good stellarator design means searching an enormous high-dimensional space, and every candidate design needs heavy plasma physics simulation. That&#x27;s the compute problem this role owns: cloud + HPC clusters, K8s, Ray, Dask, and the platform work around it (CI&#x2F;CD, IaC, observability).<p>You&#x27;d sit directly next to the physicists and AI researchers burning through that compute, so you see exactly what your infrastructure unlocks. Python and Linux.<p>If you&#x27;ve wanted to point your platform engineering skills at something that actually matters, clean, abundant energy, this is about as direct a shot as it gets, and it&#x27;s happening in Europe.<p>Interview process: recruiter call, meet the team lead, technical panel, meet the CEO.<p><a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;proxima-fusion&#x2F;5aebfef0-0c2c-4c87-990d-bbbbd53b94d2\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;proxima-fusion&#x2F;5aebfef0-0c2c-4c87-9...</a>",
+   "time": 1790942498,
+   "type": "comment"
+  },
+  {
+   "by": "intunderflow",
+   "id": 49929283,
+   "kids": [
+    49930571
+   ],
+   "parent": 49922569,
+   "text": "Anthropic | Software Engineer (Staff+ level) | US incl Remote + Canada + Ireland + UK + Switzerland + Japan | Full Time<p>The work here is super cool but we need more really smart people to make it happen, very high talent density, lots of autonomy, very low ego colleagues and lack of top-down commands (everyone being titled MTS helps!) and working on the frontier.<p><a href=\"https:&#x2F;&#x2F;www.anthropic.com&#x2F;careers\" rel=\"nofollow\">https:&#x2F;&#x2F;www.anthropic.com&#x2F;careers</a>",
+   "time": 1790908007,
+   "type": "comment"
+  },
+  {
+   "by": "rgoldsolace",
+   "id": 49924327,
+   "parent": 49922569,
+   "text": "Solace Health | Multiple Engineering Roles | REMOTE (US) | Full-time | No visa sponsorship offered<p>We&#x27;re hiring Typescript Engineers (full-stack, backend, and platform) on all our core groups.<p>We&#x27;re Solace Health. In 4.5 years, we&#x27;ve provided free healthcare advocacy to over 200K patients on Medicare, and just begun opening access to everyone in the US. We exist to make sure nobody in the US has to navigate their healthcare journey alone. We hit Unicorn status after our February Series-C led by IVP, bringing us to $207M raised and a $1B valuation. Compensation and benefits are highly competitive and include equity.<p>Open Roles<p>- Senior Full Stack Engineer ($150k-$200k)\n- Senior Backend Engineer ($150k-$200k)\n- Staff Software Engineer ($200k-$225k, Fullstack or Backend lean)\n- Senior Platform Engineer ($150k-$175k)\n- Technical Lead ($200k-$230k, player&#x2F;coach people managers)<p>Tech Stack\nTypescript with ReactJS and NodeJS plus NestJS, PostgreSQL, GCP, SQL, TypeORM, shadcn for our UI Library and GCP. K8s for platform.<p>APPLY HERE\n<a href=\"https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;Solace?utm_source=x4QJmBQEg7\" rel=\"nofollow\">https:&#x2F;&#x2F;jobs.ashbyhq.com&#x2F;Solace?utm_source=x4QJmBQEg7</a><p>If you want to build fast with high autonomy and believe in strong typing as much as we do, we&#x27;d love to hear from you!",
+   "time": 1790874597,
+   "type": "comment"
+  }
+ ]
+}

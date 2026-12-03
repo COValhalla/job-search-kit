@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+rendercv_output/
+.venv/
+venv/
+output/
+.throwaway
+finder/state/
+
+# A person's folder (people/<name>/) holds their own resume and search; it is never committed or shared.
+people/

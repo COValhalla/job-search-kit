@@ -1,0 +1,6 @@
+{
+  "_note": "Employer job boards for software engineering roles. Each board is read by its public endpoint. Add a board by its slug only after its public endpoint answers.",
+  "greenhouse": [],
+  "lever": [],
+  "ashby": []
+}

@@ -1,0 +1,82 @@
+{
+  "_note": "Shaped to Adzuna's documented job search response (developer.adzuna.com, read 2026-11-01): results, count, and per job id, title, description, redirect_url, created, company.display_name, location.display_name, salary_min, salary_max, salary_is_predicted. Not captured from the live API, which needs an app ID and key. Replace with a captured response on the first live run.",
+  "count": 5,
+  "mean": 124500.0,
+  "results": [
+    {
+      "id": "4801112233",
+      "title": "<strong>Python</strong> Engineer (Remote)",
+      "description": "Ledgerline builds reconciliation tooling for mid-size finance teams. You will own Python services on Cloud Run and GCP, pair with the product lead on what to build next, and ship to customers every week. Fully remote across the United States.",
+      "redirect_url": "https://www.adzuna.com/details/4801112233",
+      "created": "2026-10-30T09:12:00Z",
+      "company": {"display_name": "Ledgerline"},
+      "location": {"area": ["US", "New York", "New York"], "display_name": "New York, New York"},
+      "salary_min": 130000.0,
+      "salary_max": 155000.0,
+      "salary_is_predicted": "0",
+      "category": {"label": "IT Jobs", "tag": "it-jobs"},
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "id": "4799041877",
+      "title": "Senior Backend Engineer",
+      "description": "Keystone Robotics makes field inspection robots. The backend team runs Django and FastAPI services that collect sensor data. Hybrid: three days a week in our Denver office on Blake Street.",
+      "redirect_url": "https://www.adzuna.com/details/4799041877",
+      "created": "2026-10-28T14:40:00Z",
+      "company": {"display_name": "Keystone Robotics"},
+      "location": {"area": ["US", "Colorado", "Denver"], "display_name": "Denver, Colorado"},
+      "salary_min": 110000.0,
+      "salary_max": 130000.0,
+      "salary_is_predicted": "1",
+      "category": {"label": "IT Jobs", "tag": "it-jobs"},
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "id": "4797715560",
+      "title": "Software Engineer",
+      "description": "Fieldnote Labs is hiring an engineer for on-site work in our Manhattan office. Python and Flask on the back end, with React on the front.",
+      "redirect_url": "https://www.adzuna.com/details/4797715560",
+      "created": "2026-10-31T07:05:00Z",
+      "company": {"display_name": "Fieldnote Labs"},
+      "location": {"area": ["US", "New York", "New York"], "display_name": "New York, New York"},
+      "salary_min": 125000.0,
+      "salary_max": 140000.0,
+      "salary_is_predicted": "0",
+      "category": {"label": "IT Jobs", "tag": "it-jobs"},
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "id": "4796320018",
+      "title": "Product Engineer",
+      "description": "Northstar Water is a mission-driven company that monitors municipal water systems. Product engineers build the tools that operators use every day. On-site in Boulder.",
+      "redirect_url": "https://www.adzuna.com/details/4796320018",
+      "created": "2026-10-29T16:20:00Z",
+      "company": {"display_name": "Northstar Water"},
+      "location": {"area": ["US", "Colorado", "Boulder"], "display_name": "Boulder, Colorado"},
+      "salary_min": 105000.0,
+      "salary_max": 125000.0,
+      "salary_is_predicted": "0",
+      "category": {"label": "Engineering Jobs", "tag": "engineering-jobs"},
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    },
+    {
+      "id": "4795507702",
+      "title": "<strong>Staff</strong> Python Engineer, Integrations &amp; Data",
+      "description": "Remote within the US. Lead the integration platform and its Python SDK. Senior architecture experience required.",
+      "redirect_url": "https://www.adzuna.com/details/4795507702",
+      "created": "2026-10-27T11:00:00Z",
+      "company": {"display_name": "Brightwell Health"},
+      "location": {"area": ["US", "Colorado", "Denver"], "display_name": "Denver, Colorado"},
+      "salary_min": 170000.0,
+      "salary_max": 200000.0,
+      "salary_is_predicted": "0",
+      "category": {"label": "IT Jobs", "tag": "it-jobs"},
+      "contract_type": "permanent",
+      "contract_time": "full_time"
+    }
+  ]
+}

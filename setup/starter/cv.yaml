@@ -1,0 +1,17 @@
+# Master resume (RenderCV format). Setup replaces the placeholder text with the person's confirmed
+# facts from timeline/. Render it with: .venv/bin/rendercv render "people/<name>/cv.yaml"
+cv:
+  name: Your Name
+  location: City, State
+  email: you@example.com
+  sections:
+    summary:
+      - Placeholder summary, replaced during setup.
+    experience:
+      - company: Placeholder Employer
+        position: Placeholder Title
+        location: City, State
+        start_date: 2020-01
+        end_date: present
+        highlights:
+          - Placeholder achievement, replaced during setup.

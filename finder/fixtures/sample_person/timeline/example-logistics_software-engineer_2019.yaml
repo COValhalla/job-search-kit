@@ -1,0 +1,26 @@
+role: Software Engineer
+company: Example Logistics
+start_date: 2019-06
+end_date: present
+location: Portland, OR
+
+context: |
+  A mid-sized logistics company with a small platform team that owns shipment data.
+
+responsibilities: |
+  Backend services and the pipelines that move shipment events between them.
+
+highlights:
+  - bullet: "Built the shipment event pipeline in Python, processing events from partner carriers"
+    keywords: [python, data pipelines, backend]
+    emphasis: 5
+    metrics: ""
+  - bullet: "Ran the platform on-call rotation and wrote the runbooks the rotation uses"
+    keywords: [on-call, reliability]
+    emphasis: 3
+    metrics: ""
+
+reserve:
+  - bullet: "Moved a nightly batch job to incremental processing"
+    keywords: [batch, performance]
+    when_to_use: "Roles that stress batch processing"

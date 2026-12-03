@@ -1,0 +1,21 @@
+{
+  "_note": "Made-up sample boards for the tests. Each slug is a public board the fixtures copy.",
+  "greenhouse": [
+    {
+      "slug": "bitwarden",
+      "name": "Bitwarden"
+    }
+  ],
+  "lever": [
+    {
+      "slug": "ro",
+      "name": "Ro"
+    }
+  ],
+  "ashby": [
+    {
+      "slug": "linear",
+      "name": "Linear"
+    }
+  ]
+}

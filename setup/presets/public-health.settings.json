@@ -1,0 +1,71 @@
+{
+  "name": "",
+  "_note": "Search settings for one person, from the public health preset. Setup fills every blank or null field with the person's own answers and writes this file to people/<name>/settings.json. setup/check_person.py lists any field still blank. The finder reads the folder this file sits in.",
+  "scorer": {
+    "target": "Target: program manager, senior program manager, program officer and related roles in public health, reproductive health, maternal health or health equity, where the work is running programs, partners, grants, contracts or implementation. Score clinical, sales and software engineering roles low."
+  },
+  "sources": {
+    "boards": true,
+    "remotive": false,
+    "remoteok": false,
+    "hn": false
+  },
+  "hn_max_comments": 800,
+  "scorer_batch_size": 100,
+  "scorer_text_chars": 1500,
+  "stack": {
+    "_note": "Not used for public health roles. Leave both lists empty.",
+    "prefer": [],
+    "against": [],
+    "against_penalty": 0
+  },
+  "digest_top_n": 10,
+  "digest_min_score": 3,
+  "max_drafts_per_run": 3,
+  "rules": {
+    "title_patterns": [
+      "program managers?",
+      "program officers?",
+      "program leads?",
+      "implementation (?:managers?|leads?)",
+      "public health",
+      "reproductive health",
+      "maternal",
+      "family planning",
+      "health equity"
+    ],
+    "level_label": "manager and senior",
+    "level_exclude": [
+      "director",
+      "head of",
+      "vp",
+      "vice president",
+      "chief",
+      "principal",
+      "intern",
+      "internship",
+      "new grad",
+      "junior",
+      "associate",
+      "coordinator",
+      "assistant",
+      "entry[- ]level"
+    ],
+    "pay_floor": null,
+    "home_state": {
+      "name": "",
+      "abbr": ""
+    },
+    "commute_in_area": [],
+    "commute_out_of_area": [],
+    "commute_address_check": [],
+    "commute_boundary": {
+      "inside": "",
+      "outside": ""
+    }
+  },
+  "mail": {
+    "digest_to": "",
+    "_note": "The digest goes to this address and replies come from it. Setup asks the person to type it, then confirm it."
+  }
+}

@@ -1,0 +1,16 @@
+cv:
+  name: Pat Example
+  location: Portland, OR
+  email: pat@example.test
+  sections:
+    summary:
+      - Software engineer with experience building backend services and data pipelines in Python.
+    experience:
+      - company: Example Logistics
+        position: Software Engineer
+        location: Portland, OR
+        start_date: 2019-06
+        end_date: present
+        highlights:
+          - Built the shipment event pipeline in Python, processing events from partner carriers
+          - Ran the platform on-call rotation and wrote the runbooks the rotation uses

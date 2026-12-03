@@ -1,0 +1,35 @@
+{
+ "_note": "What each posting link answered when opened on 2026-11-01 by the finder's open_link (status, and the address it ended on after redirects), from a live probe. A browser showed the PostHog page as Page not found. The Figma id 1 and the all-zero Lever id are ids no job has: that is how a closed job's link answers on those boards.",
+ "https://jobs.ashbyhq.com/posthog/20ab9628-20ff-4ae3-bd6a-46ae7e9dc6b8": [
+  404,
+  "https://jobs.ashbyhq.com/posthog/20ab9628-20ff-4ae3-bd6a-46ae7e9dc6b8"
+ ],
+ "https://boards.greenhouse.io/figma/jobs/5426468004?gh_jid=5426468004": [
+  200,
+  "https://job-boards.greenhouse.io/figma/jobs/5426468004?gh_jid=5426468004"
+ ],
+ "https://job-boards.greenhouse.io/figma/jobs/1": [
+  200,
+  "https://www.figma.com/careers/"
+ ],
+ "https://jobs.lever.co/ro/00000000-0000-0000-0000-000000000000": [
+  404,
+  "https://jobs.lever.co/ro/00000000-0000-0000-0000-000000000000"
+ ],
+ "https://www.adzuna.com/details/4801112233": [
+  403,
+  "https://www.adzuna.com/details/4801112233"
+ ],
+ "https://news.ycombinator.com/item?id=49924016": [
+  200,
+  "https://news.ycombinator.com/item?id=49924016"
+ ],
+ "https://jobs.ashbyhq.com/linear/0c7c2e26-0a98-42cf-a47c-9a3999fb513b": [
+  200,
+  "https://jobs.ashbyhq.com/linear/0c7c2e26-0a98-42cf-a47c-9a3999fb513b"
+ ],
+ "https://news.ycombinator.com/item?id=49925526": [
+  200,
+  "https://news.ycombinator.com/item?id=49925526"
+ ]
+}

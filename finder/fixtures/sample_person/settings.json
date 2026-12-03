@@ -1,0 +1,157 @@
+{
+  "name": "Pat Example",
+  "_note": "Search settings for one person, from the software engineer preset. Setup fills every blank or null field with the person's own answers and writes this file to people/<name>/settings.json. setup/check_person.py lists any field still blank. The finder reads the folder this file sits in.",
+  "scorer": {
+    "target": "Target: Product Engineer, Software Engineer, Systems Engineer, Backend Engineer, Python Engineer or Developer, or Integration Engineer roles at mid-level or Senior. For \"Systems Engineer\", fit means business systems and integrations, or hardware and software product systems. Score IT or cloud infrastructure roles low. Also fit: hands-on technical leadership roles (Director of Technology, Head of Engineering, CTO, Tech Lead, Lead Engineer, Founding Engineer) where the person still builds a good part of the week and leads a small team of about 1 to 5. Score people-management roles without hands-on building low."
+  },
+  "sources": {
+    "boards": true,
+    "remotive": true,
+    "remoteok": true,
+    "hn": true,
+    "adzuna": true,
+    "tech_jobs_for_good": true,
+    "linkedin_alerts": true
+  },
+  "adzuna": {
+    "_note": "US search of Adzuna, one call per query, led by Python. The app ID and key are read from the macOS keychain, saved through a Mac password box by finder/setup_adzuna.py. Each query is one call against Adzuna's allowance.",
+    "country": "us",
+    "results_per_page": 50,
+    "queries": [
+      "python engineer",
+      "python developer",
+      "software engineer python",
+      "product engineer python",
+      "backend engineer python",
+      "systems engineer python",
+      "integration engineer python"
+    ]
+  },
+  "hn_max_comments": 800,
+  "scorer_batch_size": 100,
+  "scorer_text_chars": 1500,
+  "stack": {
+    "_note": "Free scan of each posting's full text. A posting whose Node.js or TypeScript mentions outnumber its preferred-stack mentions is marked Node.js/TypeScript as the main language, and the scorer lowers its score by against_penalty.",
+    "prefer": [
+      "python",
+      "fastapi",
+      "flask",
+      "django",
+      "gcp",
+      "google cloud",
+      "cloud run"
+    ],
+    "against": [
+      "node[ .]?js",
+      "typescript"
+    ],
+    "against_penalty": 1
+  },
+  "size": {
+    "_note": "Company size, in employees. Up to small_max is small and adds small_bonus to the rank. More than very_large_min is very large and takes very_large_penalty off. Between them is mid: no change. The scorer estimates the count from the posting and the company's name; a company in known (matched by name, ignoring case) uses that count instead. The digest shows a Size line for each job. Folders without this block are unchanged.",
+    "small_max": 200,
+    "very_large_min": 1000,
+    "small_bonus": 1,
+    "very_large_penalty": 0.5,
+    "known": {
+      "Example Robotics": 150
+    }
+  },
+  "digest_top_n": 10,
+  "digest_min_score": 3,
+  "max_drafts_per_run": 3,
+  "rules": {
+    "title_patterns": [
+      "product engineers?",
+      "software engineers?",
+      "systems engineers?",
+      "backend engineers?",
+      "python (?:engineers?|developers?)",
+      "integration engineers?",
+      "directors? of (?:technology|engineering)",
+      "head of engineering",
+      "cto",
+      "tech leads?",
+      "lead engineers?",
+      "founding engineers?"
+    ],
+    "level_label": "mid-level, Senior, or hands-on technical leadership",
+    "level_exclude": [
+      "staff",
+      "principal",
+      "manager",
+      "managers",
+      "vp",
+      "vice president",
+      "intern",
+      "internship",
+      "new grad",
+      "junior",
+      "associate",
+      "entry[- ]level"
+    ],
+    "pay_floor": 110000,
+    "home_state": {
+      "name": "Oregon",
+      "abbr": "OR"
+    },
+    "commute_in_area": [
+      "Portland",
+      "Beaverton",
+      "Hillsboro",
+      "Lake Oswego",
+      "Tigard",
+      "Tualatin",
+      "Gresham",
+      "Milwaukie",
+      "Oregon City",
+      "Vancouver, WA",
+      "Clackamas County",
+      "Washington County",
+      "Multnomah County",
+      "Wilsonville",
+      "Sherwood",
+      "Forest Grove",
+      "Troutdale",
+      "West Linn"
+    ],
+    "commute_out_of_area": [
+      "Seattle",
+      "Tacoma",
+      "Spokane",
+      "Eugene",
+      "Salem",
+      "Bend",
+      "Sacramento",
+      "San Francisco",
+      "Oakland",
+      "Los Angeles",
+      "Denver",
+      "Boulder",
+      "Austin",
+      "Houston",
+      "Dallas",
+      "Atlanta",
+      "Chicago",
+      "New York",
+      "Boston",
+      "Miami",
+      "Phoenix",
+      "Salt Lake City"
+    ],
+    "commute_address_check": [
+      "Portland",
+      "Beaverton"
+    ],
+    "commute_boundary": {
+      "inside": "inside the Portland area",
+      "outside": "outside the Portland area"
+    }
+  },
+  "mail": {
+    "digest_to": "pat@example.test",
+    "alert_tag": "pat",
+    "_note": "Made-up sample person for the tests. Not a real address."
+  },
+  "digest_by": "email"
+}
